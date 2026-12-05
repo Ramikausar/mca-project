@@ -1,0 +1,333 @@
+================================================================================
+                         SECURESCAN PRO - SYSTEM MANUAL
+      TECHNICAL ARCHITECTURE, PACKET-LEVEL PROTOCOL GUIDE & USE CASES
+================================================================================
+
+TABLE OF CONTENTS
+--------------------------------------------------------------------------------
+1. PROJECT OVERVIEW & WORKING MECHANISM
+2. CORE USE CASES & APPLICATIONS
+3. HOW METRICS ARE DETECTED
+   3.1 MAC Address Detection
+   3.2 Hostname Resolution
+   3.3 Port & Service Version Detection
+   3.4 Operating System (OS) Fingerprinting
+   3.5 Vulnerability & Risk Scoring Engine
+4. PACKET-LEVEL DEEP DIVE: PACKETS SENT, WHEN, AND WHY
+   4.1 Phase 1: Host Discovery (Ping Sweep) Packets
+   4.2 Phase 2: Port Scanning Packets
+   4.3 Phase 3: Service & Version Detection Packets
+   4.4 Phase 4: OS Detection (TCP/IP Stack Fingerprinting) Packets
+5. SCAN EXECUTION TIMELINE & DATA FLOW
+6. DATABASE SCHEMAS & CRYPTOGRAPHIC REPORTING
+
+================================================================================
+1. PROJECT OVERVIEW & WORKING MECHANISM
+================================================================================
+
+SecureScan Pro is an enterprise-grade Vulnerability Assessment System developed 
+in Python. It provides a modern GUI interface (PySide6 / Qt) combined with 
+low-level network probing via the Nmap scanner framework, an SQLite database 
+managed via SQLAlchemy ORM, dynamic real-time charts (PyQtGraph), and a 
+cryptographically signed reporting engine (PDF, Excel, HTML).
+
+HIGH-LEVEL WORKING MECHANISM:
+--------------------------------------------------------------------------------
+1. USER INTERACTION: The user defines a project scope, enters target inputs 
+   (IPv4, IPv6, CIDR blocks, IP ranges, or Hostnames), and selects a scan profile.
+2. TARGET VALIDATION: Input regex validators parse and sanitize target formats.
+3. THREADED EXECUTION: A non-blocking background worker thread (`NmapScanWorker`)
+   instantiates `nmap.PortScanner` and executes low-level network probes without 
+   freezing the PySide6 UI event loop.
+4. PACKET GENERATION & PROBING: Raw raw network sockets (via Nmap engine) build 
+   and emit custom IPv4/IPv6, ARP, ICMP, TCP, and UDP packet sequences to target 
+   network endpoints.
+5. PARSING & ANALYSIS: Raw XML/JSON outputs from scanning probes are parsed by 
+   the `VulnerabilityAnalyzer` module, calculating risk scores (0.0 to 10.0) 
+   based on open ports, services, and CVE mapping rules.
+6. PERSISTENCE: Data is stored in SQLite (`securescan.db`) using SQLAlchemy 
+   relational models with foreign-key constraints and WAL (Write-Ahead Logging).
+7. VISUAL ANALYTICS & REPORTING: Real-time progress signals update UI widgets and 
+   charts. Cryptographic SHA-256 signatures sign compiled PDF, Excel, and HTML 
+   assessment documents.
+
+
+================================================================================
+2. CORE USE CASES & APPLICATIONS
+================================================================================
+
+1. CORPORATE VULNERABILITY AUDITING
+   - Security engineers evaluate internal networks for unauthorized open ports, 
+     outdated services, or unpatched vulnerabilities before malicious attackers 
+     exploit them.
+
+2. NETWORK ASSET INVENTORY & MANAGEMENT
+   - System administrators perform live host discovery across large CIDR blocks 
+     (e.g., 10.0.0.0/24) to track active devices, MAC addresses, network hardware 
+     vendors, and OS distributions.
+
+3. COMPLIANCE & GOVERNANCE AUDITING (PCI-DSS, ISO 27001, HIPAA)
+   - Security auditors generate immutable, digitally signed PDF/Excel/HTML 
+     reports containing audit timestamps and SHA-256 cryptographic signatures 
+     for compliance proof.
+
+4. PENETRATION TESTING FOOTPRINTING & RECONNAISSANCE
+   - Ethical hackers discover running services, banner signatures, exposed database 
+     ports (e.g., MySQL 3306, PostgreSQL 5432, Redis 6379), and operating system 
+     versions during initial attack surface mapping.
+
+5. ACADEMIC SECURITY RESEARCH & DEMONSTRATION
+   - MCA/B.Tech cybersecurity students and researchers analyze TCP/IP stack 
+     fingerprinting, packet structures, and automated vulnerability scoring.
+
+
+================================================================================
+3. HOW METRICS ARE DETECTED
+================================================================================
+
+3.1 MAC ADDRESS DETECTION
+--------------------------------------------------------------------------------
+- LOCAL SUBNET: When scanning target hosts on the same local Ethernet broadcast 
+  domain (LAN), Nmap sends ARP (Address Resolution Protocol) requests ("Who has 
+  IP X.X.X.X? Tell me"). The host replies with its hardware MAC address.
+- VENDOR LOOKUP: The first 3 octets (Organizationally Unique Identifier - OUI) 
+  of the MAC address are matched against IEEE MAC database tables to determine 
+  the hardware manufacturer (e.g., Cisco, Apple, Intel, VMware).
+- REMOTE SUBNETS: If target hosts are beyond a layer-3 router/gateway, MAC 
+  addresses cannot cross the router. The system records the target's IP and 
+  routes packets via default gateway.
+
+3.2 HOSTNAME RESOLUTION
+--------------------------------------------------------------------------------
+- REVERSE DNS LOOKUP (PTR): Nmap issues asynchronous reverse DNS queries 
+  (in-addr.arpa) to configured DNS servers for discovered IP addresses.
+- NetBIOS / mDNS: On local networks, NetBIOS Name Service (NBNS) queries (UDP 137) 
+  or Multicast DNS (mDNS UDP 5353) probes are emitted to resolve local computer names.
+
+3.3 PORT & SERVICE VERSION DETECTION (`-sV`)
+--------------------------------------------------------------------------------
+- PORT STATE DETERMINATION: Ports are categorized as:
+  * Open: Target accepted connection / replied with SYN/ACK.
+  * Closed: Target replied with RST (Reset).
+  * Filtered: Firewall/drop policy silently dropped packets (no response) or 
+    ICMP type 3 unreachable message returned.
+- SERVICE BANNER GRABBING: For open ports, Nmap connects and waits for initial 
+  service greeting banners (e.g., `SSH-2.0-OpenSSH_8.9p1 Ubuntu`).
+- PROBE MATCHING ENGINE: If no banner is sent automatically, Nmap sends specific 
+  payload probes defined in `nmap-service-probes` (such as HTTP GET requests, 
+  SSL/TLS Client Hello, SMTP EHLO, RPC null calls) and matches responses against 
+  regex signature databases to identify product names and exact version strings.
+
+3.4 OPERATING SYSTEM (OS) FINGERPRINTING (`-O`)
+--------------------------------------------------------------------------------
+- TCP/IP STACK BEHAVIOR ANALYSIS: Operating systems (Windows, Linux, macOS, 
+  FreeBSD, Cisco IOS) implement TCP/IP RFC standards with unique quirks and 
+  subtle differences in default values.
+- PROBE INJECTION: Nmap sends a sequence of up to 16 specialized TCP, UDP, and 
+  ICMP packets to open and closed ports on the target.
+- METRIC ANALYSIS:
+  * Initial Sequence Number (ISN) predictability and rate of change.
+  * TCP Options ordering (WScale, NOP, MSS, Timestamp, SACK permitted).
+  * IP Header ID generation patterns and Time to Live (TTL) values.
+  * Explicit Congestion Notification (ECN) support.
+  * TCP Window Size preferences.
+  * ICMP error message quoting and TOS (Type of Service) fields.
+- PATTERN MATCHING: Collected response characteristics form a fingerprint string 
+  that is matched against thousands of OS signatures in the `nmap-os-db`.
+
+3.5 VULNERABILITY & RISK SCORING ENGINE
+--------------------------------------------------------------------------------
+- The system processes discovered open ports, services, and OS types through 
+  `scanner/analyzer.py`.
+- Risk formula assigns weighted scores:
+  * Critical (Score 10.0): Unencrypted remote management (Telnet 23, FTP 21), 
+    outdated SMBv1 (445), exposed database ports, known CVE exploits.
+  * High (Score 8.0): Exposed RDP (3389), VNC (5900), SSH weak algorithms.
+  * Medium (Score 5.0): HTTP cleartext web services, default configuration ports.
+  * Low (Score 2.0): Standard HTTPS (443), DNS (53).
+- Cumulative host risk score is capped between 0.0 (Secure) and 10.0 (Critical).
+
+
+================================================================================
+4. PACKET-LEVEL DEEP DIVE: PACKETS SENT, WHEN, AND WHY
+================================================================================
+
+--------------------------------------------------------------------------------
+4.1 PHASE 1: HOST DISCOVERY (PING SWEEP) PACKETS
+--------------------------------------------------------------------------------
+
+1. ARP REQUEST PACKET
+   - Protocol: ARP (Layer 2)
+   - When Used: When scanning targets on the local LAN subnet.
+   - Packet Details: Opcode 1 (Request), Target IP set to target address, Target MAC 
+     set to 00:00:00:00:00:00. Broadcast Ethernet frame (FF:FF:FF:FF:FF:FF).
+   - Why Used: Fastest, 100% accurate method to discover live local Ethernet 
+     hosts regardless of firewall software running on the target.
+
+2. ICMP ECHO REQUEST PACKET
+   - Protocol: ICMP Type 8, Code 0 (Layer 3)
+   - When Used: Remote host discovery.
+   - Packet Details: IP protocol 1, ICMP Identifier & Sequence number set.
+   - Why Used: Standard ping request. If host is alive and ICMP is unblocked, 
+     target replies with ICMP Echo Reply (Type 0).
+
+3. ICMP TIMESTAMP REQUEST & ADDRESS MASK REQUEST PACKETS
+   - Protocol: ICMP Type 13 (Timestamp) & ICMP Type 17 (Address Mask)
+   - When Used: Remote host discovery when standard ICMP Echo is blocked by firewalls.
+   - Why Used: Many firewalls block ICMP Type 8 ping requests but forget to block 
+     Type 13 or Type 17 ICMP query packets.
+
+4. TCP SYN PING PACKET (Port 443 & 80)
+   - Protocol: TCP (Protocol 6), SYN Flag set
+   - When Used: Host discovery across networks (`-PS80,443`).
+   - Packet Details: Destination Port = 80 or 443, Seq = Random, ACK = 0.
+   - Why Used: If target host is alive:
+     * If port is open: Target replies with TCP SYN/ACK packet.
+     * If port is closed: Target replies with TCP RST packet.
+     * Both responses prove the host is active!
+
+5. TCP ACK PING PACKET (Port 80)
+   - Protocol: TCP (Protocol 6), ACK Flag set
+   - When Used: Host discovery across stateless firewalls (`-PA80`).
+   - Packet Details: Destination Port = 80, ACK Number = Random.
+   - Why Used: Stateless firewalls allow established TCP traffic. When target receives 
+     unsolicited ACK packet, it sends back TCP RST packet, confirming host is alive.
+
+6. UDP PING PACKET (Port 40125 / 53)
+   - Protocol: UDP (Protocol 17)
+   - When Used: Host discovery through firewalls blocking TCP (`-PU`).
+   - Packet Details: Sent to an unlikely high UDP port (e.g., 40125).
+   - Why Used: If target host is alive and port is closed, target OS kernel returns 
+     an `ICMP Port Unreachable` (Type 3, Code 3) packet, confirming the host is up.
+
+
+--------------------------------------------------------------------------------
+4.2 PHASE 2: PORT SCANNING PACKETS
+--------------------------------------------------------------------------------
+
+1. TCP SYN STEALTH SCAN PACKET (`-sS`) [DEFAULT SCAN METHOD]
+   - Protocol: TCP, SYN Flag set
+   - When Used: Port scanning (`-sS`).
+   - Packet Sequence:
+     * Scanner -> Target: TCP SYN packet to target port.
+     * Target -> Scanner (If Open): TCP SYN/ACK packet.
+     * Scanner -> Target: TCP RST packet (Immediately tears down connection).
+     * Target -> Scanner (If Closed): TCP RST/ACK packet.
+   - Why Used: Known as "Half-Open Scanning". Because the 3-way handshake is 
+     never completed (RST sent before final ACK), application servers do NOT log 
+     the connection attempt, making it fast, stealthy, and reliable.
+
+2. TCP CONNECT() SCAN PACKET (`-sT`)
+   - Protocol: TCP (Full 3-Way Handshake: SYN -> SYN/ACK -> ACK)
+   - When Used: Used when scanner is run without Administrator/root raw socket 
+     privileges.
+   - Why Used: Relies on operating system `connect()` system call to establish full 
+     TCP connection.
+
+3. UDP PORT SCAN PACKET (`-sU`)
+   - Protocol: UDP
+   - When Used: UDP Port Scanning (`-sU` for DNS 53, DHCP 67, SNMP 161, NTP 123).
+   - Packet Sequence: Empty or protocol-specific UDP packet sent to target port.
+   - Response Handling:
+     * If ICMP Port Unreachable (Type 3, Code 3) returned -> Port is CLOSED.
+     * If no response received after retransmissions -> Port is OPEN|FILTERED.
+     * If UDP response packet received -> Port is OPEN.
+
+4. TCP NULL, FIN, AND XMAS SCAN PACKETS (`-sN`, `-sF`, `-sX`)
+   - Protocol: TCP with non-standard flag combinations:
+     * NULL Scan (`-sN`): No flags set (000000).
+     * FIN Scan (`-sF`): Only FIN flag set.
+     * Xmas Scan (`-sX`): FIN, PSH, and URG flags set (lights up packet like Christmas tree).
+   - Why Used: According to RFC 793, any TCP segment missing SYN, RST, or ACK flag 
+     arriving at a CLOSED port MUST elicit a RST reply, whereas an OPEN port MUST 
+     silently drop the packet. Used to bypass simple non-stateful packet filters.
+
+
+--------------------------------------------------------------------------------
+4.3 PHASE 3: SERVICE & VERSION DETECTION PACKETS (`-sV`)
+--------------------------------------------------------------------------------
+
+1. APPLICATION GREETING WAIT
+   - Scanner establishes TCP connection and waits 5 seconds to capture server-initiated 
+     banners (SSH, FTP, SMTP, POP3, IMAP).
+
+2. PROTOCOL PROBE INJECTION PACKETS
+   - If no automatic banner is sent, Nmap sends sequential application payload probes:
+     * `GetRequest` Probe: `GET / HTTP/1.0\r\n\r\n` -> Elicits HTTP server header 
+       (e.g., `Server: Apache/2.4.52 (Ubuntu)`).
+     * `HTTPOptions` Probe: `OPTIONS / HTTP/1.0\r\n\r\n` -> Queries supported HTTP methods.
+     * `RTSPRequest` Probe: `OPTIONS * RTSP/1.0\r\n\r\n` -> Queries media streaming services.
+     * `SSLSessionReq` / TLS Client Hello Probe: TLS handshake bytes -> Elicits 
+       SSL/TLS version, cipher suites, and X.509 certificate fields.
+     * `SMBProgNeg` Probe: NetBIOS/SMB negotiation packet -> Identifies Windows OS 
+       build numbers and Samba file sharing versions.
+     * `DNSVersionManager` Probe: TXT query for `version.bind` -> Discovers DNS 
+       server versions (BIND, dnsmasq).
+
+
+--------------------------------------------------------------------------------
+4.4 PHASE 4: OS DETECTION (TCP/IP STACK FINGERPRINTING) PACKETS (`-O`)
+--------------------------------------------------------------------------------
+
+During OS detection (`-O`), Nmap transmits 16 specific probe packets in rapid 
+succession and records exact field values of returning packets:
+
+1. SEQ, OPS, WIN, AND T1-T7 PROBES (7 TCP Packets to OPEN Port)
+   - Packets contain varying TCP options:
+     * T1: SYN packet with WScale=10, NOP, MSS=1460, SACK permitted, TSval=0xFFFFFFFF.
+     * T2: NULL packet (No flags) with WScale=0, MSS=1400.
+     * T3: SYN, FIN, URG, PSH packet with WScale=5, NOP, MSS=640.
+     * T4: ACK packet with WScale=10, TS.
+     * T5: SYN packet to CLOSED port with WScale=10, NOP, MSS=536.
+     * T6: ACK packet to CLOSED port with WScale=10.
+     * T7: FIN, PSH, URG packet to CLOSED port.
+
+2. U1 PROBE (1 UDP Packet to CLOSED Port)
+   - UDP packet filled with 300 bytes of character `C` sent to a closed UDP port.
+   - Examines returned `ICMP Port Unreachable` packet to inspect if the original 
+     IP header and 8 bytes of payload were returned intact or modified by target kernel.
+
+3. IE1 AND IE2 PROBES (2 ICMP Packets)
+   - IE1: ICMP Echo Request with IP TOS=0x00, Code=9, Seq=295.
+   - IE2: ICMP Echo Request with IP TOS=0x04, Code=0, Seq=296.
+   - Analyzes ICMP response Code, TOS values, and error message handling.
+
+
+================================================================================
+5. SCAN EXECUTION TIMELINE & DATA FLOW
+================================================================================
+
++-----------------------------------------------------------------------------+
+| TIME      | ACTION                    | PACKET SENT / RECEIVED              |
++-----------------------------------------------------------------------------+
+| 0.00s     | Target Parsing & Resolv.  | DNS PTR Lookup (UDP 53)             |
+| 0.05s     | Host Discovery            | ARP Broadcast Request / ICMP Ping   |
+| 0.15s     | Host Confirmed Live       | ARP Reply / ICMP Echo Reply Received|
+| 0.20s     | Port Scan Initiation      | TCP SYN packets to target ports     |
+| 0.50s     | Port Scan Completion      | TCP SYN/ACK & RST replies cataloged |
+| 0.55s     | Service Detection         | HTTP GET / TLS Hello / SSH probes   |
+| 1.20s     | OS Fingerprinting         | 16 T1-T7 / U1 / IE1 probes sent     |
+| 1.80s     | Risk Score Calculation    | Internal CVSS weight algorithm runs |
+| 1.90s     | SQLite Persistence        | SQLAlchemy inserts hosts/ports/vulns|
+| 2.00s     | Report Generation & Sign  | PDF/Excel/HTML built & SHA-256 signed|
++-----------------------------------------------------------------------------+
+
+
+================================================================================
+6. DATABASE SCHEMAS & CRYPTOGRAPHIC REPORTING
+================================================================================
+
+1. RELATIONAL DATABASE ENGINE (SQLAlchemy & SQLite)
+   - Projects (1) ---> Scans (N) ---> Hosts (N) ---> Ports (N) ---> Services (1)
+                                      |----------> Vulnerabilities (N)
+                                      |----------> Operating Systems (N)
+   - Reports table stores SHA-256 digital hashes for every compiled report file 
+     to ensure document non-repudiation and integrity verification.
+
+2. CRYPTOGRAPHIC SIGNATURE COMPUTATION
+   - SHA-256 Hash Digest = SHA256( Report Binary Data + Timestamp + Salt )
+   - Embedded at the footer of PDF, Excel, and HTML reports for audit compliance.
+
+================================================================================
+                        END OF DOCUMENTATION GUIDE
+================================================================================

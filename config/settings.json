@@ -1,0 +1,12 @@
+{
+    "theme": "Dark",
+    "db_path": "D:\\mca project\\New folder\\nikto + namp\\database\\securescan.db",
+    "export_path": "D:\\mca project\\New folder\\nikto + namp\\exports",
+    "nikto_path": "nikto",
+    "nmap_path": "nmap",
+    "default_scan_type": "Quick Scan",
+    "auto_save": true,
+    "logging_level": "DEBUG",
+    "notifications_enabled": true,
+    "backup_path": "D:\\mca project\\New folder\\nikto + namp\\backups"
+}

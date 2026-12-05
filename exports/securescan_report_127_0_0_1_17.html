@@ -1,0 +1,264 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SecureScan Pro - Vulnerability Assessment Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0B1120;
+            color: #F9FAFB;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            border-bottom: 2px solid #00E5FF;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-area h1 {
+            color: #00E5FF;
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+        .logo-area span {
+            color: #9CA3AF;
+            font-size: 14px;
+        }
+        .meta-area {
+            text-align: right;
+            color: #9CA3AF;
+            font-size: 14px;
+        }
+        .card {
+            background-color: #111827;
+            border: 1px solid #1F2937;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 30px;
+        }
+        .card-title {
+            color: #00E5FF;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            border-left: 4px solid #00E5FF;
+            padding-left: 10px;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .metric-card {
+            background: linear-gradient(135deg, #111827 0%, #1F2937 100%);
+            border: 1px solid #374151;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        .metric-value {
+            font-size: 36px;
+            font-weight: bold;
+            color: #F9FAFB;
+            margin: 10px 0;
+        }
+        .metric-value.critical { color: #EF4444; }
+        .metric-value.high { color: #F59E0B; }
+        .metric-value.medium { color: #3B82F6; }
+        .metric-value.low { color: #10B981; }
+        
+        .metric-label {
+            color: #9CA3AF;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #1F2937;
+        }
+        th {
+            background-color: #1F2937;
+            color: #00E5FF;
+            font-weight: 600;
+        }
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+        .badge {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        .badge.critical { background-color: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid #EF4444; }
+        .badge.high { background-color: rgba(245, 158, 11, 0.2); color: #F59E0B; border: 1px solid #F59E0B; }
+        .badge.medium { background-color: rgba(59, 130, 246, 0.2); color: #3B82F6; border: 1px solid #3B82F6; }
+        .badge.low { background-color: rgba(16, 185, 129, 0.2); color: #10B981; border: 1px solid #10B981; }
+        .badge.info { background-color: rgba(156, 163, 175, 0.2); color: #9CA3AF; border: 1px solid #9CA3AF; }
+
+        .badge.up { background-color: rgba(16, 185, 129, 0.2); color: #10B981; }
+        .badge.down { background-color: rgba(239, 68, 68, 0.2); color: #EF4444; }
+
+        .vuln-item {
+            border-bottom: 1px solid #1F2937;
+            padding: 15px 0;
+        }
+        .vuln-item:last-child {
+            border-bottom: none;
+        }
+        .vuln-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .vuln-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #F9FAFB;
+        }
+        .vuln-desc {
+            color: #9CA3AF;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .vuln-recom {
+            background-color: rgba(0, 229, 255, 0.05);
+            border-left: 3px solid #00E5FF;
+            padding: 10px 15px;
+            font-size: 14px;
+            color: #E5E7EB;
+        }
+        .signature {
+            border-top: 1px solid #1F2937;
+            margin-top: 50px;
+            padding-top: 20px;
+            font-size: 12px;
+            color: #6B7280;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-area">
+                <h1>SECURESCAN PRO</h1>
+                <span>Enterprise Vulnerability Assessment System</span>
+            </div>
+            <div class="meta-area">
+                <div>Project: Test Project</div>
+                <div>Generated: 2026-08-04 20:54:40 UTC</div>
+                <div>Format: HTML Report</div>
+            </div>
+        </header>
+
+        <!-- Executive Summary -->
+        <div class="card">
+            <div class="card-title">Executive Summary</div>
+            <div class="grid-3">
+                <div class="metric-card">
+                    <div class="metric-label">Vulnerabilities Detected</div>
+                    <div class="metric-value low">
+                        0
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Scan Type</div>
+                    <div class="metric-value" style="font-size: 20px; padding: 12px 0;">Quick Scan</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Hosts Active</div>
+                    <div class="metric-value">1</div>
+                </div>
+            </div>
+            
+            <h4 style="color: #00E5FF; margin-top: 30px; margin-bottom: 10px;">Severity Profile</h4>
+            <div style="display: flex; gap: 10px;">
+                <span class="badge critical">Critical: 0</span>
+                <span class="badge high">High: 0</span>
+                <span class="badge medium">Medium: 0</span>
+                <span class="badge low">Low: 0</span>
+                <span class="badge info">Info: 0</span>
+            </div>
+        </div>
+
+        <!-- Scan Details -->
+        <div class="card">
+            <div class="card-title">Scan Configurations</div>
+            <table style="width: 50%;">
+                <tr>
+                    <td style="color:#9CA3AF; width: 40%;">Target Address</td>
+                    <td>127.0.0.1</td>
+                </tr>
+                <tr>
+                    <td style="color:#9CA3AF;">Start Time</td>
+                    <td>2026-08-04 15:24:40</td>
+                </tr>
+                <tr>
+                    <td style="color:#9CA3AF;">End Time</td>
+                    <td>N/A</td>
+                </tr>
+                <tr>
+                    <td style="color:#9CA3AF;">Duration</td>
+                    <td>0 seconds</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Hosts and Ports -->
+        <div class="card">
+            <div class="card-title">Discovered Hosts and Ports</div>
+            
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">127.0.0.1 (localhost)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            MAC: N/A | Vendor: Unknown | Latency: 0.0s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <p style="color:#9CA3AF; font-size:14px;">No open ports discovered on this host.</p>
+                        
+                    </div>
+                
+            
+        </div>
+
+        <!-- Vulnerability Disclosures -->
+        <div class="card">
+            <div class="card-title">Vulnerability Disclosures</div>
+            
+                <p style="color:#9CA3AF;">No vulnerabilities detected.</p>
+            
+        </div>
+
+
+        <!-- Report Integrity Signature -->
+        <div class="signature">
+            Digital Signature: a30e81fa8c687e83723ea4746354e6b9386de154b8ba076c4af674d9cbb8c3df
+            <br>
+            SecureScan Pro Report Engine. Compiled and Signed using SHA-256. Confidential.
+        </div>
+    </div>
+</body>
+</html>

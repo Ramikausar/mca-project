@@ -1,0 +1,775 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SecureScan Pro - Vulnerability Assessment Report</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0B1120;
+            color: #F9FAFB;
+            margin: 0;
+            padding: 0;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        header {
+            border-bottom: 2px solid #00E5FF;
+            padding-bottom: 20px;
+            margin-bottom: 40px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo-area h1 {
+            color: #00E5FF;
+            margin: 0;
+            font-size: 28px;
+            letter-spacing: 1px;
+        }
+        .logo-area span {
+            color: #9CA3AF;
+            font-size: 14px;
+        }
+        .meta-area {
+            text-align: right;
+            color: #9CA3AF;
+            font-size: 14px;
+        }
+        .card {
+            background-color: #111827;
+            border: 1px solid #1F2937;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 30px;
+        }
+        .card-title {
+            color: #00E5FF;
+            font-size: 18px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            border-left: 4px solid #00E5FF;
+            padding-left: 10px;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+        .metric-card {
+            background: linear-gradient(135deg, #111827 0%, #1F2937 100%);
+            border: 1px solid #374151;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+        }
+        .metric-value {
+            font-size: 36px;
+            font-weight: bold;
+            color: #F9FAFB;
+            margin: 10px 0;
+        }
+        .metric-value.critical { color: #EF4444; }
+        .metric-value.high { color: #F59E0B; }
+        .metric-value.medium { color: #3B82F6; }
+        .metric-value.low { color: #10B981; }
+        
+        .metric-label {
+            color: #9CA3AF;
+            font-size: 14px;
+            text-transform: uppercase;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 20px;
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #1F2937;
+        }
+        th {
+            background-color: #1F2937;
+            color: #00E5FF;
+            font-weight: 600;
+        }
+        tr:hover {
+            background-color: rgba(255, 255, 255, 0.02);
+        }
+        .badge {
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        .badge.critical { background-color: rgba(239, 68, 68, 0.2); color: #EF4444; border: 1px solid #EF4444; }
+        .badge.high { background-color: rgba(245, 158, 11, 0.2); color: #F59E0B; border: 1px solid #F59E0B; }
+        .badge.medium { background-color: rgba(59, 130, 246, 0.2); color: #3B82F6; border: 1px solid #3B82F6; }
+        .badge.low { background-color: rgba(16, 185, 129, 0.2); color: #10B981; border: 1px solid #10B981; }
+        .badge.info { background-color: rgba(156, 163, 175, 0.2); color: #9CA3AF; border: 1px solid #9CA3AF; }
+
+        .badge.up { background-color: rgba(16, 185, 129, 0.2); color: #10B981; }
+        .badge.down { background-color: rgba(239, 68, 68, 0.2); color: #EF4444; }
+
+        .vuln-item {
+            border-bottom: 1px solid #1F2937;
+            padding: 15px 0;
+        }
+        .vuln-item:last-child {
+            border-bottom: none;
+        }
+        .vuln-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 10px;
+        }
+        .vuln-title {
+            font-size: 16px;
+            font-weight: bold;
+            color: #F9FAFB;
+        }
+        .vuln-desc {
+            color: #9CA3AF;
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .vuln-recom {
+            background-color: rgba(0, 229, 255, 0.05);
+            border-left: 3px solid #00E5FF;
+            padding: 10px 15px;
+            font-size: 14px;
+            color: #E5E7EB;
+        }
+        .signature {
+            border-top: 1px solid #1F2937;
+            margin-top: 50px;
+            padding-top: 20px;
+            font-size: 12px;
+            color: #6B7280;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo-area">
+                <h1>SECURESCAN PRO</h1>
+                <span>Enterprise Vulnerability Assessment System</span>
+            </div>
+            <div class="meta-area">
+                <div>Project: 22</div>
+                <div>Generated: 2026-10-30 22:21:39 UTC</div>
+                <div>Format: HTML Report</div>
+            </div>
+        </header>
+
+        <!-- Executive Summary -->
+        <div class="card">
+            <div class="card-title">Executive Summary</div>
+            <div class="grid-3">
+                <div class="metric-card">
+                    <div class="metric-label">Vulnerabilities Detected</div>
+                    <div class="metric-value low">
+                        2
+                    </div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Scan Type</div>
+                    <div class="metric-value" style="font-size: 20px; padding: 12px 0;">Quick Scan</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Hosts Active</div>
+                    <div class="metric-value">13</div>
+                </div>
+            </div>
+            
+            <h4 style="color: #00E5FF; margin-top: 30px; margin-bottom: 10px;">Severity Profile</h4>
+            <div style="display: flex; gap: 10px;">
+                <span class="badge critical">Critical: 0</span>
+                <span class="badge high">High: 0</span>
+                <span class="badge medium">Medium: 2</span>
+                <span class="badge low">Low: 0</span>
+                <span class="badge info">Info: 0</span>
+            </div>
+        </div>
+
+        <!-- Scan Details -->
+        <div class="card">
+            <div class="card-title">Scan Configurations</div>
+            <table style="width: 50%;">
+                <tr>
+                    <td style="color:#9CA3AF; width: 40%;">Target Address</td>
+                    <td>192.168.0.1/24</td>
+                </tr>
+                <tr>
+                    <td style="color:#9CA3AF;">Start Time</td>
+                    <td>2026-10-30 16:29:15</td>
+                </tr>
+                <tr>
+                    <td style="color:#9CA3AF;">End Time</td>
+                    <td>2026-10-30 16:35:25</td>
+                </tr>
+                <tr>
+                    <td style="color:#9CA3AF;">Duration</td>
+                    <td>370 seconds</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Hosts and Ports -->
+        <div class="card">
+            <div class="card-title">Discovered Hosts and Ports</div>
+            
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.1 (TP-Link Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Linux / Unix Server (TTL=64)</strong> | MAC: 98:25:4A:25:C8:7D | Vendor: TP-Link Systems | Latency: 0.017222s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>22</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>ssh</td>
+                                            <td>Dropbear sshd</td>
+                                            <td>2020.80</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>53</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>tcpwrapped</td>
+                                            <td>Domain Name Server (DNS)</td>
+                                            <td>Standard TCP Service</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>80</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>http</td>
+                                            <td>TP-LINK WAP http config</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>1900</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>upnp</td>
+                                            <td>Portable SDK for UPnP devices</td>
+                                            <td>1.6.19</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.100 (Arcadyan Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Generic Network Device</strong> | MAC: C0:D7:AA:4D:DB:6F | Vendor: Arcadyan | Latency: 0.044565s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <p style="color:#9CA3AF; font-size:14px;">No open ports discovered on this host.</p>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.103 (Amazon Device (Echo/Fire))</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Generic Network Device</strong> | MAC: 94:3A:91:A6:C5:45 | Vendor: Amazon Technologies | Latency: 0.186s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <p style="color:#9CA3AF; font-size:14px;">No open ports discovered on this host.</p>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.107 (LG Electronics Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Generic Network Device</strong> | MAC: 4C:BC:E9:E6:D7:84 | Vendor: LG Innotek | Latency: 0.019715s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <p style="color:#9CA3AF; font-size:14px;">No open ports discovered on this host.</p>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.108 (DESKTOP-D3NUF8K)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Microsoft Windows</strong> | MAC: N/A | Vendor: N/A | Latency: 0.001082s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>135</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>msrpc</td>
+                                            <td>Microsoft Windows RPC</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>139</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>netbios-ssn</td>
+                                            <td>Microsoft Windows netbios-ssn</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>445</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>microsoft-ds</td>
+                                            <td>Microsoft SMB Directory Service</td>
+                                            <td>SMBv2/v3</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>5357</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>http</td>
+                                            <td>Microsoft HTTPAPI httpd</td>
+                                            <td>2.0</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>5432</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>postgresql</td>
+                                            <td>PostgreSQL DB</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.110 (Device (192.168.0.110))</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Generic Network Device</strong> | MAC: E2:80:F7:67:7C:8C | Vendor: N/A | Latency: 0.167044s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <p style="color:#9CA3AF; font-size:14px;">No open ports discovered on this host.</p>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.111 (Hon Hai Precision IND.CO. Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Linux / Unix OS (TTL=64)</strong> | MAC: BC:C7:46:FC:CA:54 | Vendor: Hon Hai Precision IND.CO. | Latency: 0.013917s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>80</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>http</td>
+                                            <td>HTTP Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>8008</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>http</td>
+                                            <td>HTTP Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>8009</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>castv2</td>
+                                            <td>Ninja Sphere Chromecast driver</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>8443</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>https-alt</td>
+                                            <td>HTTPS-ALT Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.112 (Device (192.168.0.112))</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Linux / Unix OS (TTL=64)</strong> | MAC: 92:A7:2D:26:2E:EA | Vendor: N/A | Latency: 0.159326s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>49152</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>tcpwrapped</td>
+                                            <td>TCPWRAPPED Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.114 (Device (192.168.0.114))</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Generic Network Device</strong> | MAC: A2:84:BF:B6:94:5E | Vendor: N/A | Latency: 0.272496s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <p style="color:#9CA3AF; font-size:14px;">No open ports discovered on this host.</p>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.2 (TP-Link Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Linux / Unix OS (TTL=64)</strong> | MAC: B0:19:21:92:CB:6D | Vendor: TP-Link Systems | Latency: 0.011673s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>80</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>http</td>
+                                            <td>HTTP Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>443</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>https</td>
+                                            <td>HTTPS Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>49152</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>upnp</td>
+                                            <td>Portable SDK for UPnP devices</td>
+                                            <td>1.3.1</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.3 (HP Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Linux (Ubuntu)</strong> | MAC: BC:E9:2F:82:B1:B8 | Vendor: HP | Latency: 0.016905s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>22</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>ssh</td>
+                                            <td>OpenSSH</td>
+                                            <td>10.2p1 Ubuntu 2ubuntu3.8</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.4 (Hon Hai Precision IND.CO. Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Linux / Unix OS (TTL=64)</strong> | MAC: BC:C7:46:FC:CA:54 | Vendor: Hon Hai Precision IND.CO. | Latency: 0.011648s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>80</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>http</td>
+                                            <td>HTTP Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>8008</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>http</td>
+                                            <td>HTTP Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>8009</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>castv2</td>
+                                            <td>Ninja Sphere Chromecast driver</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>8443</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>https-alt</td>
+                                            <td>HTTPS-ALT Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+                    <div style="margin-bottom: 30px; border-bottom: 1px solid #1F2937; padding-bottom: 20px;">
+                        <h3 style="color:#F9FAFB; margin-bottom: 5px;">192.168.0.5 (TP-Link Device)</h3>
+                        <p style="color:#9CA3AF; font-size:14px; margin: 0 0 15px 0;">
+                            OS: <strong style="color:#00E5FF;">Linux / Unix OS (TTL=64)</strong> | MAC: DC:62:79:4E:28:34 | Vendor: TP-Link Systems | Latency: 0.025492s | Status: <span class="badge up">up</span>
+                        </p>
+                        
+                        <h5 style="color:#00E5FF; margin: 10px 0;">Open Ports & Services</h5>
+                        
+                            <table>
+                                <thead>
+                                    <tr>
+                                        <th>Port</th>
+                                        <th>Protocol</th>
+                                        <th>State</th>
+                                        <th>Service</th>
+                                        <th>Product</th>
+                                        <th>Version</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    
+                                        <tr>
+                                            <td>443</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>https</td>
+                                            <td>HTTPS Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>554</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>rtsp</td>
+                                            <td>RTSP Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                        <tr>
+                                            <td>8443</td>
+                                            <td>tcp</td>
+                                            <td><span class="badge up">open</span></td>
+                                            <td>https-alt</td>
+                                            <td>HTTPS-ALT Service</td>
+                                            <td>Active Protocol</td>
+                                        </tr>
+                                    
+                                </tbody>
+                            </table>
+                        
+                    </div>
+                
+            
+        </div>
+
+        <!-- Vulnerability Disclosures -->
+        <div class="card">
+            <div class="card-title">Vulnerability Disclosures</div>
+            
+                
+                    <div class="vuln-item">
+                        <div class="vuln-header">
+                            <span class="vuln-title">Insecure Protocol Port Open: SSH (Port 22/tcp)</span>
+                            <div>
+                                <span class="badge medium">Medium</span>
+                                <span class="badge medium">CVSS: 5.5</span>
+                            </div>
+                        </div>
+                        <div style="font-size:12px; color:#9CA3AF; margin-bottom:10px;">Host: 192.168.0.1 | Source: Port Analyzer</div>
+                        <div class="vuln-desc">SSH service is accessible from the network.</div>
+                        <div class="vuln-recom">
+                            <strong>Remediation:</strong> Restrict access to trusted IP addresses using firewall rules. Disable root login in sshd_config and enforce public key authentication instead of password logins.
+                        </div>
+                    </div>
+                
+                    <div class="vuln-item">
+                        <div class="vuln-header">
+                            <span class="vuln-title">Insecure Protocol Port Open: SSH (Port 22/tcp)</span>
+                            <div>
+                                <span class="badge medium">Medium</span>
+                                <span class="badge medium">CVSS: 5.5</span>
+                            </div>
+                        </div>
+                        <div style="font-size:12px; color:#9CA3AF; margin-bottom:10px;">Host: 192.168.0.1 | Source: Port Analyzer</div>
+                        <div class="vuln-desc">SSH service is accessible from the network.</div>
+                        <div class="vuln-recom">
+                            <strong>Remediation:</strong> Restrict access to trusted IP addresses using firewall rules. Disable root login in sshd_config and enforce public key authentication instead of password logins.
+                        </div>
+                    </div>
+                
+            
+        </div>
+
+
+        <!-- Report Integrity Signature -->
+        <div class="signature">
+            Digital Signature: b13a53f1d8a2edcab45df3fae623729ff79d3761632987d90857e6eef0f10e71
+            <br>
+            SecureScan Pro Report Engine. Compiled and Signed using SHA-256. Confidential.
+        </div>
+    </div>
+</body>
+</html>

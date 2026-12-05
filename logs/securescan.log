@@ -1,0 +1,834 @@
+[2026-07-24 13:02:26,179] [INFO] [MainThread] [config.py:43] - No configuration file found. Using default settings.
+[2026-07-24 13:02:26,180] [INFO] [MainThread] [config.py:56] - Configuration settings saved successfully.
+[2026-07-24 13:02:26,349] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:02:26,373] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'Test Project' was created.
+[2026-07-24 13:02:37,690] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:02:37,725] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:02:37,757] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 1 created for target 127.0.0.1 (Quick Scan).
+[2026-07-24 13:02:37,853] [INFO] [MainThread] [repository.py:29] - Audit [Scan Deleted]: Scan ID 1 for target 127.0.0.1 was deleted.
+[2026-07-24 13:25:41,837] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:25:51,683] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 13:25:51,690] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:25:51,759] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'Default Project' was created.
+[2026-07-24 13:25:51,760] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 13:25:51,848] [CRITICAL] [MainThread] [main.py:24] - Unhandled Exception Encountered:
+Traceback (most recent call last):
+  File "D:\mca project\New folder\nikto + namp\app\main.py", line 83, in <module>
+    main()
+    ~~~~^^
+  File "D:\mca project\New folder\nikto + namp\app\main.py", line 77, in main
+    main_window = MainWindow()
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 34, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 147, in init_ui
+    self.page_dashboard = DashboardPage(self)
+                          ~~~~~~~~~~~~~^^^^^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\dashboard_page.py", line 17, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\dashboard_page.py", line 50, in init_ui
+    c1_vbox.addWidget(QLabel("Vulnerability Severity Profile", self.chart1_card, objectName="CardTitle", class_="CardTitle"))
+                      ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: PySide6.QtWidgets.QLabel.__init__(): 'class_' is not a Qt property or a signal
+
+[2026-07-24 13:25:51,849] [ERROR] [MainThread] [repository.py:25] - Audit [Application Crash]: Fatal exception: PySide6.QtWidgets.QLabel.__init__(): 'class_' is not a Qt property or a signal
+[2026-07-24 13:26:35,320] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:26:49,027] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:26:49,910] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 13:26:49,973] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:26:49,996] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 13:26:50,063] [CRITICAL] [MainThread] [main.py:24] - Unhandled Exception Encountered:
+Traceback (most recent call last):
+  File "D:\mca project\New folder\nikto + namp\app\main.py", line 83, in <module>
+    main()
+    ~~~~^^
+  File "D:\mca project\New folder\nikto + namp\app\main.py", line 77, in main
+    main_window = MainWindow()
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 34, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 147, in init_ui
+    self.page_dashboard = DashboardPage(self)
+                          ~~~~~~~~~~~~~^^^^^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\dashboard_page.py", line 17, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\dashboard_page.py", line 50, in init_ui
+    c1_vbox.addWidget(QLabel("Vulnerability Severity Profile", self.chart1_card, objectName="CardTitle", class_="CardTitle"))
+                      ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: PySide6.QtWidgets.QLabel.__init__(): 'class_' is not a Qt property or a signal
+
+[2026-07-24 13:26:50,065] [ERROR] [MainThread] [repository.py:25] - Audit [Application Crash]: Fatal exception: PySide6.QtWidgets.QLabel.__init__(): 'class_' is not a Qt property or a signal
+[2026-07-24 13:33:42,416] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:33:42,459] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:33:42,488] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 1 created for target 127.0.0.1 (Quick Scan).
+[2026-07-24 13:33:42,548] [INFO] [MainThread] [repository.py:29] - Audit [Scan Deleted]: Scan ID 1 for target 127.0.0.1 was deleted.
+[2026-07-24 13:33:51,904] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:33:53,028] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 13:33:53,045] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:33:53,072] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 13:33:53,187] [CRITICAL] [MainThread] [main.py:24] - Unhandled Exception Encountered:
+Traceback (most recent call last):
+  File "D:\mca project\New folder\nikto + namp\app\main.py", line 83, in <module>
+    main()
+    ~~~~^^
+  File "D:\mca project\New folder\nikto + namp\app\main.py", line 77, in main
+    main_window = MainWindow()
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 34, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 149, in init_ui
+    self.page_scan = ScanPage(self)
+                     ~~~~~~~~^^^^^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\scan_page.py", line 24, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\scan_page.py", line 153, in init_ui
+    self.list_hosts.setPlaceholderText("No hosts discovered yet")
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'PySide6.QtWidgets.QListWidget' object has no attribute 'setPlaceholderText'
+
+[2026-07-24 13:33:53,188] [ERROR] [MainThread] [repository.py:25] - Audit [Application Crash]: Fatal exception: 'PySide6.QtWidgets.QListWidget' object has no attribute 'setPlaceholderText'
+[2026-07-24 13:34:17,491] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:34:18,482] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 13:34:18,498] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:34:18,521] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 13:35:41,013] [INFO] [MainThread] [config.py:38] - Configuration settings loaded successfully.
+[2026-07-24 13:35:41,989] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 13:35:42,007] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 13:35:42,031] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 13:36:39,459] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 1 created for target 192.168.0.3 (OS Detection).
+[2026-07-24 13:36:39,463] [INFO] [Dummy-3] [nmap_engine.py:28] - Starting Nmap scan (ID: 1) for target: 192.168.0.3
+[2026-07-24 13:36:39,527] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 1 status updated to Scanning (5%).
+[2026-07-24 13:36:55,079] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 1
+[2026-07-24 13:36:55,082] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.0.3
+[2026-07-24 13:36:55,087] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Host at 0x222fd02ce10> is not bound to a Session; lazy load operation of attribute 'operating_systems' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-24 13:36:55,090] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 1 status updated to Completed (None%).
+[2026-07-24 13:37:08,962] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 2 created for target 192.168.0.3 (OS Detection).
+[2026-07-24 13:37:08,967] [INFO] [Dummy-9] [nmap_engine.py:28] - Starting Nmap scan (ID: 2) for target: 192.168.0.3
+[2026-07-24 13:37:08,977] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 2 status updated to Scanning (5%).
+[2026-07-24 13:37:24,089] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 2 status updated to Cancelled (None%).
+[2026-07-24 13:38:34,440] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 3 created for target 192.168.0.5 (Full Scan).
+[2026-07-24 13:38:34,442] [INFO] [Dummy-13] [nmap_engine.py:28] - Starting Nmap scan (ID: 3) for target: 192.168.0.5
+[2026-07-24 13:38:34,448] [INFO] [Dummy-13] [repository.py:29] - Audit [Scan Updated]: Scan ID 3 status updated to Scanning (5%).
+[2026-07-24 13:43:39,850] [INFO] [Dummy-13] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 3
+[2026-07-24 13:43:39,852] [DEBUG] [Dummy-13] [analyzer.py:25] - Analyzing host: 192.168.0.5
+[2026-07-24 13:43:39,853] [ERROR] [Dummy-13] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x222fa76ab70> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-24 13:43:39,855] [INFO] [Dummy-13] [repository.py:29] - Audit [Scan Updated]: Scan ID 3 status updated to Completed (None%).
+[2026-07-24 13:52:45,885] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 3
+[2026-07-24 13:52:45,988] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 3 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_5_3.pdf
+[2026-07-24 13:52:45,988] [INFO] [MainThread] [pdf_report.py:348] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_5_3.pdf
+[2026-07-24 13:53:31,592] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 4 created for target 192.168.0.1/24 (OS Detection).
+[2026-07-24 13:53:31,594] [INFO] [Dummy-29] [nmap_engine.py:28] - Starting Nmap scan (ID: 4) for target: 192.168.0.1/24
+[2026-07-24 13:53:31,601] [INFO] [Dummy-29] [repository.py:29] - Audit [Scan Updated]: Scan ID 4 status updated to Scanning (5%).
+[2026-07-24 13:54:48,045] [INFO] [Dummy-29] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 4
+[2026-07-24 13:54:48,047] [DEBUG] [Dummy-29] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-07-24 13:54:48,051] [ERROR] [Dummy-29] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x222fd0b3890> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-24 13:54:48,052] [INFO] [Dummy-29] [repository.py:29] - Audit [Scan Updated]: Scan ID 4 status updated to Completed (None%).
+[2026-07-24 13:56:44,244] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'test 2' was created.
+[2026-07-24 13:57:30,354] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 5 created for target 192.168.0.111 (Aggressive Scan).
+[2026-07-24 13:57:30,356] [INFO] [Dummy-37] [nmap_engine.py:28] - Starting Nmap scan (ID: 5) for target: 192.168.0.111
+[2026-07-24 13:57:30,363] [INFO] [Dummy-37] [repository.py:29] - Audit [Scan Updated]: Scan ID 5 status updated to Scanning (5%).
+[2026-07-24 13:57:49,224] [INFO] [Dummy-37] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 5
+[2026-07-24 13:57:49,225] [DEBUG] [Dummy-37] [analyzer.py:25] - Analyzing host: 192.168.0.111
+[2026-07-24 13:57:49,227] [INFO] [Dummy-37] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 5
+[2026-07-24 13:57:49,229] [INFO] [Dummy-37] [repository.py:29] - Audit [Scan Updated]: Scan ID 5 status updated to Completed (None%).
+[2026-07-24 13:58:01,076] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 6 created for target 192.168.0.111 (Full Scan).
+[2026-07-24 13:58:01,079] [INFO] [Dummy-43] [nmap_engine.py:28] - Starting Nmap scan (ID: 6) for target: 192.168.0.111
+[2026-07-24 13:58:01,085] [INFO] [Dummy-43] [repository.py:29] - Audit [Scan Updated]: Scan ID 6 status updated to Scanning (5%).
+[2026-07-24 14:08:19,351] [INFO] [Dummy-43] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 6
+[2026-07-24 14:08:19,353] [DEBUG] [Dummy-43] [analyzer.py:25] - Analyzing host: 192.168.0.111
+[2026-07-24 14:08:19,354] [INFO] [Dummy-43] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 6
+[2026-07-24 14:08:19,357] [INFO] [Dummy-43] [repository.py:29] - Audit [Scan Updated]: Scan ID 6 status updated to Completed (None%).
+[2026-07-24 16:08:45,023] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:08:45,078] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:08:45,099] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'Test Project' was created.
+[2026-07-24 16:08:45,103] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 1 created for target 127.0.0.1 (Quick Scan).
+[2026-07-24 16:08:45,154] [INFO] [MainThread] [repository.py:29] - Audit [Scan Deleted]: Scan ID 1 for target 127.0.0.1 was deleted.
+[2026-07-24 16:09:46,967] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:09:47,804] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:09:47,809] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:09:47,843] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'Default Project' was created.
+[2026-07-24 16:09:47,843] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:10:28,474] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:10:29,421] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:10:29,453] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:10:29,498] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:11:15,014] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 1 created for target 192.168.0.1/24 (Quick Scan).
+[2026-07-24 16:11:15,016] [INFO] [Dummy-8] [nmap_engine.py:28] - Starting Nmap scan (ID: 1) for target: 192.168.0.1/24
+[2026-07-24 16:11:15,025] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 1 status updated to Scanning (5%).
+[2026-07-24 16:11:38,641] [INFO] [Dummy-8] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 1
+[2026-07-24 16:11:38,643] [DEBUG] [Dummy-8] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-07-24 16:11:38,649] [ERROR] [Dummy-8] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x20155830e10> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-24 16:11:38,651] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 1 status updated to Completed (None%).
+[2026-07-24 16:14:00,291] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'os' was created.
+[2026-07-24 16:14:10,953] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 2 created for target 192.168.0.1/24 (OS Detection).
+[2026-07-24 16:14:10,954] [INFO] [Dummy-18] [nmap_engine.py:28] - Starting Nmap scan (ID: 2) for target: 192.168.0.1/24
+[2026-07-24 16:14:10,960] [INFO] [Dummy-18] [repository.py:29] - Audit [Scan Updated]: Scan ID 2 status updated to Scanning (5%).
+[2026-07-24 16:16:10,430] [INFO] [Dummy-18] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 2
+[2026-07-24 16:16:10,431] [DEBUG] [Dummy-18] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-07-24 16:16:10,432] [ERROR] [Dummy-18] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x2015583b1b0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-24 16:16:10,438] [INFO] [Dummy-18] [repository.py:29] - Audit [Scan Updated]: Scan ID 2 status updated to Completed (None%).
+[2026-07-24 16:17:35,048] [CRITICAL] [MainThread] [main.py:24] - Unhandled Exception Encountered:
+Traceback (most recent call last):
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\history_page.py", line 162, in view_scan_details
+    self.main_window.show_host_details_page(scan_id)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 256, in show_host_details_page
+    self.page_host_details.load_scan_details(scan_id)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\host_details_page.py", line 243, in load_scan_details
+    self.load_nikto_table(scan.nikto_results)
+                          ^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scan' object has no attribute 'nikto_results'
+
+[2026-07-24 16:17:35,050] [ERROR] [MainThread] [repository.py:25] - Audit [Application Crash]: Fatal exception: 'Scan' object has no attribute 'nikto_results'
+[2026-07-24 16:17:47,085] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:17:48,028] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:17:48,049] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:17:48,091] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:18:01,074] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 2
+[2026-07-24 16:18:01,117] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 2 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_2.pdf
+[2026-07-24 16:18:01,117] [INFO] [MainThread] [pdf_report.py:330] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_2.pdf
+[2026-07-24 16:18:11,122] [CRITICAL] [MainThread] [main.py:24] - Unhandled Exception Encountered:
+Traceback (most recent call last):
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\history_page.py", line 162, in view_scan_details
+    self.main_window.show_host_details_page(scan_id)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\mca project\New folder\nikto + namp\ui\windows\main_window.py", line 256, in show_host_details_page
+    self.page_host_details.load_scan_details(scan_id)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\host_details_page.py", line 243, in load_scan_details
+    self.load_nikto_table(scan.nikto_results)
+                          ^^^^^^^^^^^^^^^^^^
+AttributeError: 'Scan' object has no attribute 'nikto_results'
+
+[2026-07-24 16:18:11,123] [ERROR] [MainThread] [repository.py:25] - Audit [Application Crash]: Fatal exception: 'Scan' object has no attribute 'nikto_results'
+[2026-07-24 16:18:36,754] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:18:37,766] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:18:37,784] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:18:37,826] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:31:07,444] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:31:08,289] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:31:08,313] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:31:08,331] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:31:20,882] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:31:21,838] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:31:21,851] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:31:21,893] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:33:57,977] [INFO] [MainThread] [repository.py:29] - Audit [Database Backup]: Database backed up to securescan_backup_20260724_163357.db
+[2026-07-24 16:34:05,497] [ERROR] [MainThread] [repository.py:616] - Database restore failed: name 'engine' is not defined
+[2026-07-24 16:34:52,937] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 3 created for target https://kausarrami.vercel.app/ (Quick Scan).
+[2026-07-24 16:34:52,939] [INFO] [Dummy-10] [nmap_engine.py:28] - Starting Nmap scan (ID: 3) for target: https://kausarrami.vercel.app/
+[2026-07-24 16:34:52,946] [INFO] [Dummy-10] [repository.py:29] - Audit [Scan Updated]: Scan ID 3 status updated to Scanning (5%).
+[2026-07-24 16:34:53,067] [INFO] [Dummy-10] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 3
+[2026-07-24 16:34:53,069] [INFO] [Dummy-10] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 3
+[2026-07-24 16:34:53,071] [INFO] [Dummy-10] [repository.py:29] - Audit [Scan Updated]: Scan ID 3 status updated to Completed (None%).
+[2026-07-24 16:35:20,047] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 4 created for target kausarrami.vercel.app (Quick Scan).
+[2026-07-24 16:35:20,048] [INFO] [Dummy-16] [nmap_engine.py:28] - Starting Nmap scan (ID: 4) for target: kausarrami.vercel.app
+[2026-07-24 16:35:20,055] [INFO] [Dummy-16] [repository.py:29] - Audit [Scan Updated]: Scan ID 4 status updated to Scanning (5%).
+[2026-07-24 16:35:23,536] [INFO] [Dummy-16] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 4
+[2026-07-24 16:35:23,537] [DEBUG] [Dummy-16] [analyzer.py:25] - Analyzing host: 64.29.17.131
+[2026-07-24 16:35:23,541] [ERROR] [Dummy-16] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x2d7bd250b90> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-24 16:35:23,544] [INFO] [Dummy-16] [repository.py:29] - Audit [Scan Updated]: Scan ID 4 status updated to Completed (None%).
+[2026-07-24 16:37:29,878] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:37:30,849] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:37:30,862] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:37:30,907] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:40:17,919] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:40:18,683] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:40:18,700] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:40:18,717] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-24 16:40:25,305] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-24 16:40:26,112] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-24 16:40:26,127] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-24 16:40:26,169] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 09:24:48,995] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-29 09:24:52,407] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-29 09:25:01,389] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-29 09:25:01,389] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-29 09:25:01,430] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-29 09:25:01,433] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-29 09:25:01,484] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 09:25:01,538] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 12:44:21,381] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-29 12:44:28,337] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-29 12:44:29,590] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-29 12:44:29,595] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-29 12:44:29,623] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-29 12:44:29,626] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-29 12:44:29,658] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 12:44:29,694] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 12:45:16,600] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 5 created for target 192.168.44.83 (OS Detection).
+[2026-07-29 12:45:16,602] [INFO] [Dummy-8] [nmap_engine.py:28] - Starting Nmap scan (ID: 5) for target: 192.168.44.83
+[2026-07-29 12:45:16,614] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 5 status updated to Scanning (5%).
+[2026-07-29 12:45:20,535] [INFO] [Dummy-8] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 5
+[2026-07-29 12:45:20,537] [DEBUG] [Dummy-8] [analyzer.py:25] - Analyzing host: 192.168.44.83
+[2026-07-29 12:45:20,541] [ERROR] [Dummy-8] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x22633364ff0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-29 12:45:20,544] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 5 status updated to Completed (None%).
+[2026-07-29 12:52:00,492] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-29 12:52:01,603] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-29 12:52:01,610] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-29 12:52:01,668] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 12:53:07,467] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project '22' was created.
+[2026-07-29 12:53:42,205] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 6 created for target 192.168.44.83 (Custom Scan).
+[2026-07-29 12:53:42,207] [INFO] [Dummy-5] [nmap_engine.py:28] - Starting Nmap scan (ID: 6) for target: 192.168.44.83
+[2026-07-29 12:53:42,215] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 6 status updated to Scanning (5%).
+[2026-07-29 12:53:42,991] [INFO] [Dummy-5] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 6
+[2026-07-29 12:53:42,993] [DEBUG] [Dummy-5] [analyzer.py:25] - Analyzing host: 192.168.44.83
+[2026-07-29 12:53:42,994] [INFO] [Dummy-5] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 6
+[2026-07-29 12:53:42,997] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 6 status updated to Completed (None%).
+[2026-07-29 12:54:13,323] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 7 created for target 192.168.44.83 (Quick Scan).
+[2026-07-29 12:54:13,325] [INFO] [Dummy-11] [nmap_engine.py:28] - Starting Nmap scan (ID: 7) for target: 192.168.44.83
+[2026-07-29 12:54:13,332] [INFO] [Dummy-11] [repository.py:29] - Audit [Scan Updated]: Scan ID 7 status updated to Scanning (5%).
+[2026-07-29 12:54:14,102] [INFO] [Dummy-11] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 7
+[2026-07-29 12:54:14,103] [DEBUG] [Dummy-11] [analyzer.py:25] - Analyzing host: 192.168.44.83
+[2026-07-29 12:54:14,107] [ERROR] [Dummy-11] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1352dc32a30> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-29 12:54:14,110] [INFO] [Dummy-11] [repository.py:29] - Audit [Scan Updated]: Scan ID 7 status updated to Completed (None%).
+[2026-07-29 12:55:53,462] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 8 created for target 192.168.44.1/24 (Quick Scan).
+[2026-07-29 12:55:53,464] [INFO] [Dummy-17] [nmap_engine.py:28] - Starting Nmap scan (ID: 8) for target: 192.168.44.1/24
+[2026-07-29 12:55:53,472] [INFO] [Dummy-17] [repository.py:29] - Audit [Scan Updated]: Scan ID 8 status updated to Scanning (5%).
+[2026-07-29 12:56:15,753] [INFO] [Dummy-17] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 8
+[2026-07-29 12:56:15,755] [DEBUG] [Dummy-17] [analyzer.py:25] - Analyzing host: 192.168.44.1
+[2026-07-29 12:56:15,758] [ERROR] [Dummy-17] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x13548ea05f0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-29 12:56:15,760] [INFO] [Dummy-17] [repository.py:29] - Audit [Scan Updated]: Scan ID 8 status updated to Completed (None%).
+[2026-07-29 13:00:27,593] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 8
+[2026-07-29 13:00:27,789] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 8 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_1_24_8.pdf
+[2026-07-29 13:00:27,789] [INFO] [MainThread] [pdf_report.py:330] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_1_24_8.pdf
+[2026-07-29 13:02:24,902] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 9 created for target 192.168.44.42 (OS Detection).
+[2026-07-29 13:02:24,903] [INFO] [Dummy-27] [nmap_engine.py:28] - Starting Nmap scan (ID: 9) for target: 192.168.44.42
+[2026-07-29 13:02:24,911] [INFO] [Dummy-27] [repository.py:29] - Audit [Scan Updated]: Scan ID 9 status updated to Scanning (5%).
+[2026-07-29 13:02:35,472] [INFO] [Dummy-27] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 9
+[2026-07-29 13:02:35,473] [DEBUG] [Dummy-27] [analyzer.py:25] - Analyzing host: 192.168.44.42
+[2026-07-29 13:02:35,475] [ERROR] [Dummy-27] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x13548ea3250> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-29 13:02:35,476] [INFO] [Dummy-27] [repository.py:29] - Audit [Scan Updated]: Scan ID 9 status updated to Completed (None%).
+[2026-07-29 13:03:11,109] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 10 created for target 192.168.44.83 (OS Detection).
+[2026-07-29 13:03:11,110] [INFO] [Dummy-33] [nmap_engine.py:28] - Starting Nmap scan (ID: 10) for target: 192.168.44.83
+[2026-07-29 13:03:11,118] [INFO] [Dummy-33] [repository.py:29] - Audit [Scan Updated]: Scan ID 10 status updated to Scanning (5%).
+[2026-07-29 13:03:14,929] [INFO] [Dummy-33] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 10
+[2026-07-29 13:03:14,930] [DEBUG] [Dummy-33] [analyzer.py:25] - Analyzing host: 192.168.44.83
+[2026-07-29 13:03:14,933] [ERROR] [Dummy-33] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x13548ebb430> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-29 13:03:14,935] [INFO] [Dummy-33] [repository.py:29] - Audit [Scan Updated]: Scan ID 10 status updated to Completed (None%).
+[2026-07-29 21:07:41,999] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-29 21:07:54,020] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-29 21:07:54,035] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-29 21:07:54,117] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 21:10:24,182] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-07-29 21:10:25,259] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-07-29 21:10:25,285] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-07-29 21:10:25,309] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-07-29 21:11:22,478] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 11 created for target 192.168.0.3-104 (OS Detection).
+[2026-07-29 21:11:22,480] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 11) for target: 192.168.0.3-104
+[2026-07-29 21:11:22,509] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 11 status updated to Scanning (5%).
+[2026-07-29 21:11:49,432] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 11 status updated to Cancelled (None%).
+[2026-07-29 21:12:02,260] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 12 created for target 192.168.0.3-104 (OS Detection).
+[2026-07-29 21:12:02,262] [INFO] [Dummy-7] [nmap_engine.py:30] - Starting Nmap scan (ID: 12) for target: 192.168.0.3-104
+[2026-07-29 21:12:02,273] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 12 status updated to Scanning (5%).
+[2026-07-29 21:13:01,383] [INFO] [Dummy-7] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 12
+[2026-07-29 21:13:01,388] [DEBUG] [Dummy-7] [analyzer.py:25] - Analyzing host: 192.168.0.104
+[2026-07-29 21:13:01,389] [DEBUG] [Dummy-7] [analyzer.py:25] - Analyzing host: 192.168.0.3
+[2026-07-29 21:13:01,393] [ERROR] [Dummy-7] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Host at 0x1f8350ba8f0> is not bound to a Session; lazy load operation of attribute 'operating_systems' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-07-29 21:13:01,396] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 12 status updated to Completed (None%).
+[2026-07-29 21:13:56,326] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 13 created for target 192.168.0.1/24 (Full Scan).
+[2026-07-29 21:13:56,328] [INFO] [Dummy-13] [nmap_engine.py:30] - Starting Nmap scan (ID: 13) for target: 192.168.0.1/24
+[2026-07-29 21:13:56,334] [INFO] [Dummy-13] [repository.py:29] - Audit [Scan Updated]: Scan ID 13 status updated to Scanning (5%).
+[2026-08-04 20:02:23,498] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:02:37,085] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-08-04 20:02:37,112] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-04 20:02:37,164] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-04 20:05:28,500] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:05:29,638] [INFO] [MainThread] [main.py:47] - Initializing SecureScan Pro Application Layer...
+[2026-08-04 20:05:29,674] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-04 20:05:29,724] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-04 20:53:36,085] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:53:36,114] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-04 20:53:36,188] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 14 created for target 127.0.0.1 (Quick Scan).
+[2026-08-04 20:53:54,833] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:54:08,623] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:54:09,047] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-04 20:54:09,121] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 15 created for target 127.0.0.1 (Quick Scan).
+[2026-08-04 20:54:19,541] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:54:19,963] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-04 20:54:20,027] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 16 created for target 127.0.0.1 (Quick Scan).
+[2026-08-04 20:54:20,031] [INFO] [MainThread] [html_report.py:324] - Generating HTML report for Scan ID: 16
+[2026-08-04 20:54:39,718] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:54:40,148] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-04 20:54:40,213] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 17 created for target 127.0.0.1 (Quick Scan).
+[2026-08-04 20:54:40,220] [INFO] [MainThread] [html_report.py:325] - Generating HTML report for Scan ID: 17
+[2026-08-04 20:54:40,263] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered HTML report for scan ID 17 at D:\mca project\New folder\nikto + namp\exports\securescan_report_127_0_0_1_17.html
+[2026-08-04 20:54:40,263] [INFO] [MainThread] [html_report.py:437] - HTML report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_127_0_0_1_17.html
+[2026-08-04 20:54:40,263] [INFO] [MainThread] [excel_report.py:17] - Generating Excel report for Scan ID: 17
+[2026-08-04 20:54:40,341] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered XLSX report for scan ID 17 at D:\mca project\New folder\nikto + namp\exports\securescan_report_127_0_0_1_17.xlsx
+[2026-08-04 20:54:40,341] [INFO] [MainThread] [excel_report.py:281] - Excel report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_127_0_0_1_17.xlsx
+[2026-08-04 20:54:40,341] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 17
+[2026-08-04 20:54:40,391] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 17 at D:\mca project\New folder\nikto + namp\exports\securescan_report_127_0_0_1_17.pdf
+[2026-08-04 20:54:40,391] [INFO] [MainThread] [pdf_report.py:330] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_127_0_0_1_17.pdf
+[2026-08-04 20:55:11,590] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:55:46,499] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-04 20:55:47,396] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-04 20:55:47,399] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-04 20:55:47,471] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-04 20:56:16,178] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 18 created for target 192.168.0.1-5 (Full Scan).
+[2026-08-04 20:56:16,180] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 18) for target: 192.168.0.1-5
+[2026-08-04 20:56:16,193] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 18 status updated to Scanning (5%).
+[2026-08-04 21:01:24,056] [INFO] [MainThread] [nmap_engine.py:316] - Killing child nmap process: 11396
+[2026-08-04 21:01:24,078] [INFO] [Dummy-3] [nmap_engine.py:293] - Nmap scan worker terminated due to cancellation request.
+[2026-08-04 21:01:24,080] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 18 status updated to Cancelled (None%).
+[2026-08-04 21:01:41,833] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 19 created for target 192.168.0.1-5 (OS Detection).
+[2026-08-04 21:01:41,835] [INFO] [Dummy-7] [nmap_engine.py:30] - Starting Nmap scan (ID: 19) for target: 192.168.0.1-5
+[2026-08-04 21:01:41,841] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 19 status updated to Scanning (5%).
+[2026-08-04 21:02:48,129] [INFO] [Dummy-7] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 19
+[2026-08-04 21:02:48,132] [DEBUG] [Dummy-7] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-08-04 21:02:48,135] [ERROR] [Dummy-7] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1dca7f16710> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-04 21:02:48,139] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 19 status updated to Completed (None%).
+[2026-08-04 21:04:11,882] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 20 created for target 192.168.0.1-5 (Quick Scan).
+[2026-08-04 21:04:11,885] [INFO] [Dummy-13] [nmap_engine.py:30] - Starting Nmap scan (ID: 20) for target: 192.168.0.1-5
+[2026-08-04 21:04:11,891] [INFO] [Dummy-13] [repository.py:29] - Audit [Scan Updated]: Scan ID 20 status updated to Scanning (5%).
+[2026-08-04 21:05:00,880] [INFO] [Dummy-13] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 20
+[2026-08-04 21:05:00,882] [DEBUG] [Dummy-13] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-08-04 21:05:00,885] [ERROR] [Dummy-13] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1dca7f17110> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-04 21:05:00,888] [INFO] [Dummy-13] [repository.py:29] - Audit [Scan Updated]: Scan ID 20 status updated to Completed (None%).
+[2026-08-05 09:20:06,084] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-05 09:20:07,795] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-05 09:20:07,835] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-05 09:20:07,875] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-05 09:20:43,807] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 21 created for target 192.168.46.160 (Full Scan).
+[2026-08-05 09:20:43,809] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 21) for target: 192.168.46.160
+[2026-08-05 09:20:43,821] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 21 status updated to Scanning (5%).
+[2026-08-05 09:26:03,357] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 21
+[2026-08-05 09:26:03,361] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.46.160
+[2026-08-05 09:26:03,368] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1a2a275c7d0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-05 09:26:03,373] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 21 status updated to Completed (None%).
+[2026-08-05 09:35:51,743] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-05 09:35:58,316] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-05 09:35:58,321] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-05 09:35:58,379] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-05 13:26:35,362] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-05 13:26:42,686] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-05 13:26:42,693] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-05 13:26:42,779] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-05 13:28:58,373] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 22 created for target 192.168.46.160 (OS Detection).
+[2026-08-05 13:28:58,375] [INFO] [Dummy-8] [nmap_engine.py:30] - Starting Nmap scan (ID: 22) for target: 192.168.46.160
+[2026-08-05 13:28:58,400] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 22 status updated to Scanning (5%).
+[2026-08-05 13:29:00,485] [INFO] [Dummy-8] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 22
+[2026-08-05 13:29:00,487] [DEBUG] [Dummy-8] [analyzer.py:25] - Analyzing host: 192.168.46.160
+[2026-08-05 13:29:00,490] [ERROR] [Dummy-8] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1c3675022b0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-05 13:29:00,493] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 22 status updated to Completed (None%).
+[2026-08-05 13:29:43,550] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 7
+[2026-08-05 13:29:43,660] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 7 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_83_7.pdf
+[2026-08-05 13:29:43,660] [INFO] [MainThread] [pdf_report.py:330] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_83_7.pdf
+[2026-08-05 13:30:30,254] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 9
+[2026-08-05 13:30:30,282] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 9 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_42_9.pdf
+[2026-08-05 13:30:30,283] [INFO] [MainThread] [pdf_report.py:330] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_42_9.pdf
+[2026-08-05 13:32:22,581] [INFO] [MainThread] [repository.py:29] - Audit [Database Backup]: Database backed up to securescan_backup_20260805_133222.db
+[2026-08-10 09:21:07,670] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-10 09:21:09,688] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-10 09:21:09,693] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-10 09:21:09,778] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-10 09:22:40,342] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 23 created for target 192.168.40.83-85 (Full Scan).
+[2026-08-10 09:22:40,343] [INFO] [Dummy-8] [nmap_engine.py:30] - Starting Nmap scan (ID: 23) for target: 192.168.40.83-85
+[2026-08-10 09:22:40,352] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 23 status updated to Scanning (5%).
+[2026-08-10 09:25:42,071] [INFO] [Dummy-8] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 23
+[2026-08-10 09:25:42,075] [DEBUG] [Dummy-8] [analyzer.py:25] - Analyzing host: 192.168.40.83
+[2026-08-10 09:25:42,083] [ERROR] [Dummy-8] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x2b3b9fe37f0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-10 09:25:42,089] [INFO] [Dummy-8] [repository.py:29] - Audit [Scan Updated]: Scan ID 23 status updated to Completed (None%).
+[2026-08-10 09:46:59,324] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 24 created for target 192.168.40.96 (Full Scan).
+[2026-08-10 09:46:59,325] [INFO] [Dummy-16] [nmap_engine.py:30] - Starting Nmap scan (ID: 24) for target: 192.168.40.96
+[2026-08-10 09:46:59,329] [INFO] [Dummy-16] [repository.py:29] - Audit [Scan Updated]: Scan ID 24 status updated to Scanning (5%).
+[2026-08-10 09:50:11,358] [INFO] [MainThread] [nmap_engine.py:316] - Killing child nmap process: 28168
+[2026-08-10 09:50:11,375] [INFO] [Dummy-16] [nmap_engine.py:293] - Nmap scan worker terminated due to cancellation request.
+[2026-08-10 09:50:11,378] [INFO] [Dummy-16] [repository.py:29] - Audit [Scan Updated]: Scan ID 24 status updated to Cancelled (None%).
+[2026-08-10 09:50:36,550] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 25 created for target 192.168.40.96 (OS Detection).
+[2026-08-10 09:50:36,551] [INFO] [Dummy-20] [nmap_engine.py:30] - Starting Nmap scan (ID: 25) for target: 192.168.40.96
+[2026-08-10 09:50:36,556] [INFO] [Dummy-20] [repository.py:29] - Audit [Scan Updated]: Scan ID 25 status updated to Scanning (5%).
+[2026-08-10 09:51:05,188] [INFO] [Dummy-20] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 25
+[2026-08-10 09:51:05,189] [DEBUG] [Dummy-20] [analyzer.py:25] - Analyzing host: 192.168.40.96
+[2026-08-10 09:51:05,190] [INFO] [Dummy-20] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 25
+[2026-08-10 09:51:05,194] [INFO] [Dummy-20] [repository.py:29] - Audit [Scan Updated]: Scan ID 25 status updated to Completed (None%).
+[2026-08-10 09:51:30,941] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 26 created for target 192.168.40.96 (Quick Scan).
+[2026-08-10 09:51:30,944] [INFO] [Dummy-26] [nmap_engine.py:30] - Starting Nmap scan (ID: 26) for target: 192.168.40.96
+[2026-08-10 09:51:30,948] [INFO] [Dummy-26] [repository.py:29] - Audit [Scan Updated]: Scan ID 26 status updated to Scanning (5%).
+[2026-08-10 09:51:45,767] [INFO] [Dummy-26] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 26
+[2026-08-10 09:51:45,768] [DEBUG] [Dummy-26] [analyzer.py:25] - Analyzing host: 192.168.40.96
+[2026-08-10 09:51:45,769] [INFO] [Dummy-26] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 26
+[2026-08-10 09:51:45,772] [INFO] [Dummy-26] [repository.py:29] - Audit [Scan Updated]: Scan ID 26 status updated to Completed (None%).
+[2026-08-10 09:57:20,730] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-10 09:57:21,715] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-10 09:57:21,751] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-10 09:57:21,791] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-10 09:58:16,066] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 27 created for target 192.168.40.83-90 (OS Detection).
+[2026-08-10 09:58:16,067] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 27) for target: 192.168.40.83-90
+[2026-08-10 09:58:16,075] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 27 status updated to Scanning (5%).
+[2026-08-10 09:59:12,372] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 27
+[2026-08-10 09:59:12,376] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.40.83
+[2026-08-10 09:59:12,381] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1dcca9ba030> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-10 09:59:12,386] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 27 status updated to Completed (None%).
+[2026-08-13 10:29:13,805] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-13 10:29:16,508] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-13 10:29:16,511] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-13 10:29:16,542] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-13 10:34:29,935] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 28 created for target 192.168.47.210 (Quick Scan).
+[2026-08-13 10:34:29,937] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 28) for target: 192.168.47.210
+[2026-08-13 10:34:29,945] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 28 status updated to Scanning (5%).
+[2026-08-13 10:34:31,231] [INFO] [MainThread] [nmap_engine.py:316] - Killing child nmap process: 26736
+[2026-08-13 10:34:31,239] [INFO] [Dummy-3] [nmap_engine.py:293] - Nmap scan worker terminated due to cancellation request.
+[2026-08-13 10:34:31,243] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 28 status updated to Cancelled (None%).
+[2026-08-13 10:34:48,721] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 29 created for target 192.168.47.210 (Full Scan).
+[2026-08-13 10:34:48,723] [INFO] [Dummy-7] [nmap_engine.py:30] - Starting Nmap scan (ID: 29) for target: 192.168.47.210
+[2026-08-13 10:34:48,729] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 29 status updated to Scanning (5%).
+[2026-08-13 10:35:32,773] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 27
+[2026-08-13 10:35:32,847] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 27 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_40_83-90_27.pdf
+[2026-08-13 10:35:32,847] [INFO] [MainThread] [pdf_report.py:330] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_40_83-90_27.pdf
+[2026-08-13 10:38:12,512] [INFO] [Dummy-7] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 29
+[2026-08-13 10:38:12,514] [DEBUG] [Dummy-7] [analyzer.py:25] - Analyzing host: 192.168.47.210
+[2026-08-13 10:38:12,517] [ERROR] [Dummy-7] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1ed64d7d6d0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-13 10:38:12,520] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 29 status updated to Completed (None%).
+[2026-08-21 09:54:23,278] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-21 09:54:28,056] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-21 09:54:28,059] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-21 09:54:28,088] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-21 09:55:02,426] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 30 created for target 192.168.40.5 (Full Scan).
+[2026-08-21 09:55:02,428] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 30) for target: 192.168.40.5
+[2026-08-21 09:55:02,437] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 30 status updated to Scanning (5%).
+[2026-08-21 09:58:03,971] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 30
+[2026-08-21 09:58:03,973] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.40.5
+[2026-08-21 09:58:03,978] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x21d9b40a030> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-21 09:58:03,982] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 30 status updated to Completed (None%).
+[2026-08-21 10:01:33,137] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-21 10:01:58,417] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-21 10:01:58,455] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-21 10:02:08,839] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-21 10:02:09,255] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 1
+[2026-08-21 10:02:09,378] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 1 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.pdf
+[2026-08-21 10:02:09,378] [INFO] [MainThread] [pdf_report.py:328] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.pdf
+[2026-08-21 10:13:43,506] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-08-21 10:13:44,255] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-08-21 10:13:44,258] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-08-21 10:13:44,325] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-08-21 10:15:05,003] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 31 created for target 192.168.44.127 (Aggressive Scan).
+[2026-08-21 10:15:05,005] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 31) for target: 192.168.44.127
+[2026-08-21 10:15:05,014] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 31 status updated to Scanning (5%).
+[2026-08-21 10:15:32,940] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 31
+[2026-08-21 10:15:32,942] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.44.127
+[2026-08-21 10:15:32,947] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1ecbafd11d0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-21 10:15:32,950] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 31 status updated to Completed (None%).
+[2026-08-21 10:16:47,141] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 32 created for target 192.168.44.100-150 (Aggressive Scan).
+[2026-08-21 10:16:47,143] [INFO] [Dummy-9] [nmap_engine.py:30] - Starting Nmap scan (ID: 32) for target: 192.168.44.100-150
+[2026-08-21 10:16:47,151] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 32 status updated to Scanning (5%).
+[2026-08-21 10:20:01,678] [INFO] [Dummy-9] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 32
+[2026-08-21 10:20:01,680] [DEBUG] [Dummy-9] [analyzer.py:25] - Analyzing host: 192.168.44.114
+[2026-08-21 10:20:01,683] [ERROR] [Dummy-9] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1ecbb01a490> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-08-21 10:20:01,686] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 32 status updated to Completed (None%).
+[2026-08-21 10:25:08,615] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 32
+[2026-08-21 10:25:08,700] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 32 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_100-150_32.pdf
+[2026-08-21 10:25:08,701] [INFO] [MainThread] [pdf_report.py:328] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_44_100-150_32.pdf
+[2026-09-02 16:26:59,863] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 16:27:04,940] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-09-02 16:27:04,945] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-02 16:27:05,016] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-02 16:28:12,837] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'home test' was created.
+[2026-09-02 16:29:40,078] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 33 created for target 192.168.0.1/25 (Full Scan).
+[2026-09-02 16:29:40,079] [INFO] [Dummy-5] [nmap_engine.py:30] - Starting Nmap scan (ID: 33) for target: 192.168.0.1/25
+[2026-09-02 16:29:40,093] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 33 status updated to Scanning (5%).
+[2026-09-02 16:35:16,128] [INFO] [MainThread] [nmap_engine.py:316] - Killing child nmap process: 32268
+[2026-09-02 16:35:16,150] [INFO] [Dummy-5] [nmap_engine.py:293] - Nmap scan worker terminated due to cancellation request.
+[2026-09-02 16:35:16,154] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 33 status updated to Cancelled (None%).
+[2026-09-02 16:35:32,433] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 34 created for target 192.168.0.1/24 (Quick Scan).
+[2026-09-02 16:35:32,435] [INFO] [Dummy-9] [nmap_engine.py:30] - Starting Nmap scan (ID: 34) for target: 192.168.0.1/24
+[2026-09-02 16:35:32,444] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 34 status updated to Scanning (5%).
+[2026-09-02 16:38:41,789] [INFO] [Dummy-9] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 34
+[2026-09-02 16:38:41,792] [DEBUG] [Dummy-9] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-09-02 16:38:41,798] [ERROR] [Dummy-9] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x2ae28843610> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-09-02 16:38:41,801] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 34 status updated to Completed (None%).
+[2026-09-02 16:39:21,473] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 35 created for target 192.168.0.1/24 (Quick Scan).
+[2026-09-02 16:39:21,474] [INFO] [Dummy-15] [nmap_engine.py:30] - Starting Nmap scan (ID: 35) for target: 192.168.0.1/24
+[2026-09-02 16:39:21,484] [INFO] [Dummy-15] [repository.py:29] - Audit [Scan Updated]: Scan ID 35 status updated to Scanning (5%).
+[2026-09-02 16:39:24,307] [INFO] [MainThread] [nmap_engine.py:316] - Killing child nmap process: 20552
+[2026-09-02 16:39:24,315] [INFO] [Dummy-15] [nmap_engine.py:293] - Nmap scan worker terminated due to cancellation request.
+[2026-09-02 16:39:24,317] [INFO] [Dummy-15] [repository.py:29] - Audit [Scan Updated]: Scan ID 35 status updated to Cancelled (None%).
+[2026-09-02 16:39:47,161] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 34
+[2026-09-02 16:39:47,257] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 34 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_34.pdf
+[2026-09-02 16:39:47,258] [INFO] [MainThread] [pdf_report.py:328] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_34.pdf
+[2026-09-02 16:55:40,902] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 17:11:04,402] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 17:11:05,608] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-09-02 17:11:05,613] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-02 17:11:05,762] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-02 17:12:55,110] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 17:12:56,250] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-09-02 17:12:56,257] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-02 17:12:56,291] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-02 17:13:14,028] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 36 created for target 192.168.0.1/24 (Quick Scan).
+[2026-09-02 17:13:14,030] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 36) for target: 192.168.0.1/24
+[2026-09-02 17:13:14,042] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 36 status updated to Scanning (5%).
+[2026-09-02 17:16:28,112] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 36
+[2026-09-02 17:16:28,114] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-09-02 17:16:28,120] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x2159fd505f0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-09-02 17:16:28,124] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 36 status updated to Completed (None%).
+[2026-09-02 17:21:56,304] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 36
+[2026-09-02 17:21:56,498] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 36 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_36.pdf
+[2026-09-02 17:21:56,498] [INFO] [MainThread] [pdf_report.py:383] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_36.pdf
+[2026-09-02 17:22:05,295] [INFO] [MainThread] [html_report.py:325] - Generating HTML report for Scan ID: 36
+[2026-09-02 17:22:05,378] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered HTML report for scan ID 36 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_36.html
+[2026-09-02 17:22:05,378] [INFO] [MainThread] [html_report.py:439] - HTML report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_36.html
+[2026-09-02 17:58:00,339] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 37 created for target 192.168.0.1/24 (UDP Scan).
+[2026-09-02 17:58:00,340] [INFO] [Dummy-41] [nmap_engine.py:30] - Starting Nmap scan (ID: 37) for target: 192.168.0.1/24
+[2026-09-02 17:58:00,350] [INFO] [Dummy-41] [repository.py:29] - Audit [Scan Updated]: Scan ID 37 status updated to Scanning (5%).
+[2026-09-02 18:06:14,661] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 37
+[2026-09-02 18:06:14,702] [CRITICAL] [MainThread] [main.py:31] - Unhandled Exception Encountered:
+Traceback (most recent call last):
+  File "D:\mca project\New folder\nikto + namp\ui\widgets\history_page.py", line 220, in generate_report_from_selected
+    path, err = PDFReportGenerator.generate(scan_id)
+                ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+  File "D:\mca project\New folder\nikto + namp\reports\pdf_report.py", line 182, in generate
+    [Paragraph("<b>Execution Status:</b>", cell_bold), Paragraph(f"<font color='#10B981'><b>{scan.status}</b></font>" if scan.status == "Completed" else Paragraph(scan.status, cell_style), cell_style)],
+                                                       ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kausar Rami\AppData\Local\Programs\Python\Python314\Lib\site-packages\reportlab\platypus\paragraph.py", line 1861, in __init__
+    self._setup(text, style, bulletText or getattr(style,'bulletText',None), frags, cleanBlockQuotedText)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Kausar Rami\AppData\Local\Programs\Python\Python314\Lib\site-packages\reportlab\platypus\paragraph.py", line 1879, in _setup
+    text = cleaner(text)
+  File "C:\Users\Kausar Rami\AppData\Local\Programs\Python\Python314\Lib\site-packages\reportlab\platypus\paragraph.py", line 139, in cleanBlockQuotedText
+    L=list(filter(truth,list(map(_lineClean, split(text, '\n')))))
+                                             ~~~~~^^^^^^^^^^^^
+  File "C:\Users\Kausar Rami\AppData\Local\Programs\Python\Python314\Lib\site-packages\reportlab\platypus\paragraph.py", line 96, in split
+    return [uword for uword in (_wsc_re_split(text) if delim is None and '\xa0' in text else text.split(delim))]
+                                                                                             ~~~~~~~~~~^^^^^^^
+TypeError: Paragraph.split() missing 1 required positional argument: 'availHeight'
+
+[2026-09-02 18:06:14,703] [ERROR] [MainThread] [repository.py:25] - Audit [Application Crash]: Fatal exception: Paragraph.split() missing 1 required positional argument: 'availHeight'
+[2026-09-02 18:06:17,408] [INFO] [Dummy-41] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 37
+[2026-09-02 18:06:17,410] [DEBUG] [Dummy-41] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-09-02 18:06:17,412] [ERROR] [Dummy-41] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x2159d5bfa70> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-09-02 18:06:17,414] [INFO] [Dummy-41] [repository.py:29] - Audit [Scan Updated]: Scan ID 37 status updated to Completed (None%).
+[2026-09-02 18:07:14,968] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 18:07:16,186] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-09-02 18:07:16,194] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-02 18:07:16,237] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-02 18:08:07,081] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 37
+[2026-09-02 18:08:07,285] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 37 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.pdf
+[2026-09-02 18:08:07,285] [INFO] [MainThread] [pdf_report.py:383] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.pdf
+[2026-09-02 18:12:59,878] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 18:13:00,137] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 37
+[2026-09-02 18:13:00,282] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 37 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.pdf
+[2026-09-02 18:13:00,282] [INFO] [MainThread] [pdf_report.py:385] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.pdf
+[2026-09-02 18:14:38,912] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 18:14:39,356] [INFO] [MainThread] [excel_report.py:17] - Generating Excel report for Scan ID: 37
+[2026-09-02 18:14:39,535] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered XLSX report for scan ID 37 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.xlsx
+[2026-09-02 18:14:39,535] [INFO] [MainThread] [excel_report.py:283] - Excel report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.xlsx
+[2026-09-02 18:14:39,536] [INFO] [MainThread] [html_report.py:325] - Generating HTML report for Scan ID: 37
+[2026-09-02 18:14:39,625] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered HTML report for scan ID 37 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.html
+[2026-09-02 18:14:39,625] [INFO] [MainThread] [html_report.py:439] - HTML report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_37.html
+[2026-09-02 18:36:43,672] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-02 18:36:44,749] [INFO] [MainThread] [main.py:54] - Initializing SecureScan Pro Application Layer...
+[2026-09-02 18:36:44,753] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-02 18:36:44,786] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-14 18:48:04,824] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-14 18:48:05,125] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-14 18:48:05,199] [INFO] [MainThread] [repository.py:29] - Audit [User Created]: Default admin user 'admin' initialized.
+[2026-09-14 18:48:05,201] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-09-14 18:48:05,203] [WARNING] [MainThread] [repository.py:27] - Audit [Auth Failed]: Failed password attempt for user 'admin'.
+[2026-09-14 18:48:05,205] [WARNING] [MainThread] [repository.py:27] - Audit [Auth Failed]: Failed login attempt for unknown user 'nonexistent'.
+[2026-09-14 18:48:23,143] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-14 18:49:14,302] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-14 18:49:15,467] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-09-14 18:49:15,474] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-14 18:49:15,550] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-14 18:49:49,783] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-14 18:49:50,819] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-09-14 18:49:50,825] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-14 18:49:50,858] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-14 18:50:03,081] [WARNING] [MainThread] [repository.py:27] - Audit [Auth Failed]: Failed password attempt for user 'admin'.
+[2026-09-14 18:50:31,372] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-09-14 18:50:59,583] [INFO] [MainThread] [repository.py:29] - Audit [User Logout]: Operator 'admin' logged out successfully.
+[2026-09-14 18:51:15,561] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-09-14 18:51:41,909] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 38 created for target 192.168.0.3 (UDP Scan).
+[2026-09-14 18:51:41,913] [INFO] [Dummy-5] [nmap_engine.py:30] - Starting Nmap scan (ID: 38) for target: 192.168.0.3
+[2026-09-14 18:51:41,931] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 38 status updated to Scanning (5%).
+[2026-09-14 18:53:48,421] [INFO] [Dummy-5] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 38
+[2026-09-14 18:53:48,426] [DEBUG] [Dummy-5] [analyzer.py:25] - Analyzing host: 192.168.0.3
+[2026-09-14 18:53:48,429] [INFO] [Dummy-5] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 38
+[2026-09-14 18:53:48,432] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 38 status updated to Completed (None%).
+[2026-09-16 09:48:02,994] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-16 09:48:05,557] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-09-16 09:48:05,563] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-16 09:48:05,599] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-16 09:48:21,263] [WARNING] [MainThread] [repository.py:27] - Audit [Auth Failed]: Failed password attempt for user 'admin'.
+[2026-09-16 09:48:27,071] [WARNING] [MainThread] [repository.py:27] - Audit [Auth Failed]: Failed password attempt for user 'admin'.
+[2026-09-16 09:48:34,091] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-09-16 09:51:13,801] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 39 created for target 192.168.44.196 (Full Scan).
+[2026-09-16 09:51:13,815] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 39) for target: 192.168.44.196
+[2026-09-16 09:51:13,830] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 39 status updated to Scanning (5%).
+[2026-09-16 09:57:33,363] [INFO] [MainThread] [nmap_engine.py:429] - Killing child nmap process: 3204
+[2026-09-16 09:57:33,374] [INFO] [Dummy-3] [nmap_engine.py:406] - Nmap scan worker terminated due to cancellation request.
+[2026-09-16 09:57:33,379] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 39 status updated to Cancelled (None%).
+[2026-09-16 09:57:49,533] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 40 created for target 192.168.44.196 (OS Detection).
+[2026-09-16 09:57:49,539] [INFO] [Dummy-7] [nmap_engine.py:30] - Starting Nmap scan (ID: 40) for target: 192.168.44.196
+[2026-09-16 09:57:49,551] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 40 status updated to Scanning (5%).
+[2026-09-16 10:01:53,162] [INFO] [Dummy-7] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 40
+[2026-09-16 10:01:53,165] [DEBUG] [Dummy-7] [analyzer.py:25] - Analyzing host: 192.168.44.196
+[2026-09-16 10:01:53,166] [INFO] [Dummy-7] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 40
+[2026-09-16 10:01:53,169] [INFO] [Dummy-7] [repository.py:29] - Audit [Scan Updated]: Scan ID 40 status updated to Completed (None%).
+[2026-09-25 09:12:58,948] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-25 09:13:04,265] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-09-25 09:13:04,271] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-25 09:13:04,308] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-25 09:13:08,612] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-09-25 09:29:11,206] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-25 09:29:12,300] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-09-25 09:29:12,305] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-25 09:29:12,379] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-25 09:29:18,152] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-09-25 09:36:16,827] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 41 created for target http://juice-shop.herokuapp.com/ (Quick Scan).
+[2026-09-25 09:36:16,829] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 41) for target: http://juice-shop.herokuapp.com/
+[2026-09-25 09:36:16,842] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 41 status updated to Scanning (5%).
+[2026-09-25 09:36:17,287] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 41
+[2026-09-25 09:36:17,291] [INFO] [Dummy-3] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 41
+[2026-09-25 09:36:17,294] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 41 status updated to Completed (None%).
+[2026-09-25 09:36:27,797] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 42 created for target http://juice-shop.herokuapp.com/ (Full Scan).
+[2026-09-25 09:36:27,799] [INFO] [Dummy-9] [nmap_engine.py:30] - Starting Nmap scan (ID: 42) for target: http://juice-shop.herokuapp.com/
+[2026-09-25 09:36:27,807] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 42 status updated to Scanning (5%).
+[2026-09-25 09:36:28,101] [INFO] [Dummy-9] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 42
+[2026-09-25 09:36:28,104] [INFO] [Dummy-9] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 42
+[2026-09-25 09:36:28,107] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 42 status updated to Completed (None%).
+[2026-09-25 09:36:41,404] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 43 created for target juice-shop.herokuapp.com (OS Detection).
+[2026-09-25 09:36:41,406] [INFO] [Dummy-15] [nmap_engine.py:30] - Starting Nmap scan (ID: 43) for target: juice-shop.herokuapp.com
+[2026-09-25 09:36:41,413] [INFO] [Dummy-15] [repository.py:29] - Audit [Scan Updated]: Scan ID 43 status updated to Scanning (5%).
+[2026-09-25 09:38:00,524] [INFO] [Dummy-15] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 43
+[2026-09-25 09:38:00,526] [DEBUG] [Dummy-15] [analyzer.py:25] - Analyzing host: 46.137.15.86
+[2026-09-25 09:38:00,532] [ERROR] [Dummy-15] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x22826a07610> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-09-25 09:38:00,535] [INFO] [Dummy-15] [repository.py:29] - Audit [Scan Updated]: Scan ID 43 status updated to Completed (None%).
+[2026-09-30 08:58:25,148] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-30 08:58:27,985] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-09-30 08:58:27,991] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-30 08:58:28,044] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-30 08:58:35,977] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-09-30 08:59:38,172] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 44 created for target 192.168.40.5 (Quick Scan).
+[2026-09-30 08:59:38,174] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 44) for target: 192.168.40.5
+[2026-09-30 08:59:38,184] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 44 status updated to Scanning (5%).
+[2026-09-30 08:59:54,564] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 44
+[2026-09-30 08:59:54,567] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.40.5
+[2026-09-30 08:59:54,572] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x29c3a065b30> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-09-30 08:59:54,576] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 44 status updated to Completed (None%).
+[2026-09-30 09:01:26,787] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 45 created for target 192.168.40.5 (UDP Scan).
+[2026-09-30 09:01:26,789] [INFO] [Dummy-9] [nmap_engine.py:30] - Starting Nmap scan (ID: 45) for target: 192.168.40.5
+[2026-09-30 09:01:26,796] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 45 status updated to Scanning (5%).
+[2026-09-30 09:03:09,949] [INFO] [Dummy-9] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 45
+[2026-09-30 09:03:09,950] [DEBUG] [Dummy-9] [analyzer.py:25] - Analyzing host: 192.168.40.5
+[2026-09-30 09:03:09,951] [INFO] [Dummy-9] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 45
+[2026-09-30 09:03:09,953] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 45 status updated to Completed (None%).
+[2026-09-30 09:40:12,946] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-30 09:40:53,006] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-09-30 09:40:54,058] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-09-30 09:40:54,063] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-09-30 09:40:54,131] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-09-30 09:41:30,456] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-10-13 09:54:58,948] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-13 09:55:03,315] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-10-13 09:55:03,321] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-10-13 09:55:03,356] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-10-13 09:55:34,256] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-10-13 09:56:28,840] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 46 created for target 192.168.40.247 (Custom Scan).
+[2026-10-13 09:56:28,850] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 46) for target: 192.168.40.247
+[2026-10-13 09:56:28,863] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 46 status updated to Scanning (5%).
+[2026-10-13 09:57:02,063] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 46
+[2026-10-13 09:57:02,066] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.40.247
+[2026-10-13 09:57:02,070] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1f1249631b0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-10-13 09:57:02,073] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 46 status updated to Completed (None%).
+[2026-10-13 09:59:32,216] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 47 created for target 166.117.220.134 (Quick Scan).
+[2026-10-13 09:59:32,221] [INFO] [Dummy-11] [nmap_engine.py:30] - Starting Nmap scan (ID: 47) for target: 166.117.220.134
+[2026-10-13 09:59:32,229] [INFO] [Dummy-11] [repository.py:29] - Audit [Scan Updated]: Scan ID 47 status updated to Scanning (5%).
+[2026-10-13 10:00:16,170] [INFO] [Dummy-11] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 47
+[2026-10-13 10:00:16,171] [DEBUG] [Dummy-11] [analyzer.py:25] - Analyzing host: 166.117.220.134
+[2026-10-13 10:00:16,174] [ERROR] [Dummy-11] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1f124a27bb0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-10-13 10:00:16,176] [INFO] [Dummy-11] [repository.py:29] - Audit [Scan Updated]: Scan ID 47 status updated to Completed (None%).
+[2026-10-30 21:58:26,779] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-30 21:58:33,335] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-10-30 21:58:33,340] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-10-30 21:58:33,377] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-10-30 21:58:44,270] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-10-30 21:59:15,309] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 48 created for target 192.168.0.1/24 (Quick Scan).
+[2026-10-30 21:59:15,310] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 48) for target: 192.168.0.1/24
+[2026-10-30 21:59:15,324] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 48 status updated to Scanning (5%).
+[2026-10-30 22:05:25,490] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 48
+[2026-10-30 22:05:25,494] [DEBUG] [Dummy-3] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-10-30 22:05:25,499] [ERROR] [Dummy-3] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1512eba3750> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-10-30 22:05:25,503] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 48 status updated to Completed (None%).
+[2026-10-30 22:21:18,343] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-30 22:21:18,401] [INFO] [MainThread] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 48
+[2026-10-30 22:21:18,407] [DEBUG] [MainThread] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-10-30 22:21:18,434] [ERROR] [MainThread] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1f3b54d02d0> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-10-30 22:21:38,581] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-30 22:21:39,388] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 48
+[2026-10-30 22:21:39,553] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 48 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_48.pdf
+[2026-10-30 22:21:39,553] [INFO] [MainThread] [pdf_report.py:385] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_48.pdf
+[2026-10-30 22:21:39,554] [INFO] [MainThread] [excel_report.py:17] - Generating Excel report for Scan ID: 48
+[2026-10-30 22:21:39,654] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered XLSX report for scan ID 48 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_48.xlsx
+[2026-10-30 22:21:39,655] [INFO] [MainThread] [excel_report.py:283] - Excel report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_48.xlsx
+[2026-10-30 22:21:39,655] [INFO] [MainThread] [html_report.py:325] - Generating HTML report for Scan ID: 48
+[2026-10-30 22:21:39,721] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered HTML report for scan ID 48 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_48.html
+[2026-10-30 22:21:39,722] [INFO] [MainThread] [html_report.py:439] - HTML report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_48.html
+[2026-10-30 22:21:39,722] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 1
+[2026-10-30 22:21:39,806] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 1 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.pdf
+[2026-10-30 22:21:39,807] [INFO] [MainThread] [pdf_report.py:385] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.pdf
+[2026-10-30 22:21:39,807] [INFO] [MainThread] [excel_report.py:17] - Generating Excel report for Scan ID: 1
+[2026-10-30 22:21:39,861] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered XLSX report for scan ID 1 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.xlsx
+[2026-10-30 22:21:39,862] [INFO] [MainThread] [excel_report.py:283] - Excel report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.xlsx
+[2026-10-30 22:21:39,862] [INFO] [MainThread] [html_report.py:325] - Generating HTML report for Scan ID: 1
+[2026-10-30 22:21:39,893] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered HTML report for scan ID 1 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.html
+[2026-10-30 22:21:39,894] [INFO] [MainThread] [html_report.py:439] - HTML report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_0_1_24_1.html
+[2026-10-30 22:23:16,856] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-30 22:23:49,100] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-30 22:25:49,308] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-31 09:07:18,214] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-31 09:07:20,153] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-10-31 09:07:20,158] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-10-31 09:07:20,198] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-10-31 09:07:25,943] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-10-31 09:11:33,014] [INFO] [MainThread] [repository.py:29] - Audit [User Logout]: Operator 'admin' logged out successfully.
+[2026-10-31 09:21:17,265] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-10-31 09:21:52,562] [INFO] [MainThread] [repository.py:29] - Audit [User Logout]: Operator 'admin' logged out successfully.
+[2026-10-31 09:22:01,592] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-31 09:22:02,880] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-10-31 09:22:02,886] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-10-31 09:22:02,943] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-10-31 09:22:21,844] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-10-31 09:24:04,224] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 49 created for target 192.168.40.5 (Full Scan).
+[2026-10-31 09:24:04,226] [INFO] [Dummy-3] [nmap_engine.py:30] - Starting Nmap scan (ID: 49) for target: 192.168.40.5
+[2026-10-31 09:24:04,278] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 49 status updated to Scanning (5%).
+[2026-10-31 09:24:07,803] [INFO] [Dummy-3] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 49
+[2026-10-31 09:24:07,806] [INFO] [Dummy-3] [analyzer.py:100] - Vulnerability analysis completed for Scan ID: 49
+[2026-10-31 09:24:07,810] [INFO] [Dummy-3] [repository.py:29] - Audit [Scan Updated]: Scan ID 49 status updated to Completed (None%).
+[2026-10-31 09:25:31,345] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 50 created for target 192.168.40.103 (Quick Scan).
+[2026-10-31 09:25:31,347] [INFO] [Dummy-9] [nmap_engine.py:30] - Starting Nmap scan (ID: 50) for target: 192.168.40.103
+[2026-10-31 09:25:31,361] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 50 status updated to Scanning (5%).
+[2026-10-31 09:25:50,377] [INFO] [Dummy-9] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 50
+[2026-10-31 09:25:50,381] [DEBUG] [Dummy-9] [analyzer.py:25] - Analyzing host: 192.168.40.103
+[2026-10-31 09:25:50,387] [ERROR] [Dummy-9] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x1f73e1eab70> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-10-31 09:25:50,389] [INFO] [Dummy-9] [repository.py:29] - Audit [Scan Updated]: Scan ID 50 status updated to Completed (None%).
+[2026-10-31 09:38:10,033] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-10-31 09:38:11,769] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-10-31 09:38:11,780] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-10-31 09:38:11,848] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-10-31 09:38:19,947] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-10-31 09:52:35,498] [INFO] [MainThread] [excel_report.py:17] - Generating Excel report for Scan ID: 50
+[2026-10-31 09:52:35,579] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered XLSX report for scan ID 50 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_40_103_50.xlsx
+[2026-10-31 09:52:35,579] [INFO] [MainThread] [excel_report.py:283] - Excel report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_40_103_50.xlsx
+[2026-10-31 09:54:17,165] [INFO] [MainThread] [pdf_report.py:60] - Generating PDF report for Scan ID: 50
+[2026-10-31 09:54:17,241] [INFO] [MainThread] [repository.py:29] - Audit [Report Registered]: Registered PDF report for scan ID 50 at D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_40_103_50.pdf
+[2026-10-31 09:54:17,242] [INFO] [MainThread] [pdf_report.py:385] - PDF report successfully written to D:\mca project\New folder\nikto + namp\exports\securescan_report_192_168_40_103_50.pdf
+[2026-12-04 20:21:00,760] [INFO] [MainThread] [config.py:37] - Configuration settings loaded successfully.
+[2026-12-04 20:21:10,072] [INFO] [MainThread] [main.py:55] - Initializing SecureScan Pro Application Layer...
+[2026-12-04 20:21:10,084] [INFO] [MainThread] [database.py:37] - Database initialized successfully at D:\mca project\New folder\nikto + namp\database\securescan.db.
+[2026-12-04 20:21:10,206] [INFO] [MainThread] [repository.py:29] - Audit [Application Start]: SecureScan Pro security system started successfully.
+[2026-12-04 20:21:22,824] [WARNING] [MainThread] [repository.py:27] - Audit [Auth Failed]: Failed password attempt for user 'admin'.
+[2026-12-04 20:21:28,122] [INFO] [MainThread] [repository.py:29] - Audit [Auth Success]: User 'admin' logged in successfully.
+[2026-12-04 20:22:11,670] [INFO] [MainThread] [repository.py:29] - Audit [Project Created]: Project 'project day' was created.
+[2026-12-04 20:28:43,403] [INFO] [MainThread] [repository.py:29] - Audit [Scan Created]: Scan ID 51 created for target 192.168.0.1/24 (Quick Scan).
+[2026-12-04 20:28:43,405] [INFO] [Dummy-5] [nmap_engine.py:30] - Starting Nmap scan (ID: 51) for target: 192.168.0.1/24
+[2026-12-04 20:28:43,453] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 51 status updated to Scanning (5%).
+[2026-12-04 20:32:18,110] [INFO] [Dummy-5] [analyzer.py:16] - Analyzing vulnerabilities for Scan ID: 51
+[2026-12-04 20:32:18,112] [DEBUG] [Dummy-5] [analyzer.py:25] - Analyzing host: 192.168.0.1
+[2026-12-04 20:32:18,117] [ERROR] [Dummy-5] [analyzer.py:103] - Error analyzing vulnerabilities: Parent instance <Port at 0x220da232d50> is not bound to a Session; lazy load operation of attribute 'service' cannot proceed (Background on this error at: https://sqlalche.me/e/20/bhk3)
+[2026-12-04 20:32:18,121] [INFO] [Dummy-5] [repository.py:29] - Audit [Scan Updated]: Scan ID 51 status updated to Completed (None%).
